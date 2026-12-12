@@ -1,361 +1,1568 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WEBORA | حيث تتحول الأفكار إلى مشاريع رقمية</title>
-<link rel="canonical" href="https://amradelamradelali0-stack.github.io/webora/">
-<meta name="description" content="استوديو رقمي لتصميم وتطوير المواقع الإلكترونية للمشروعات الصغيرة والمدرسين والمطاعم والمتاجر.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1020'/%3E%3Ctext x='32' y='45' font-size='38' font-weight='700' text-anchor='middle' fill='%2338BDF8' font-family='Arial'%3EW%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#0B1020">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#07070d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fafafc" media="(prefers-color-scheme: light)">
+
+<title>Qaloryx Studio — تصميم وتطوير المواقع الإلكترونية | Turning Ideas Into Digital Experiences</title>
+<meta name="description" content="Qaloryx Studio استوديو متخصص في تصميم وتطوير المواقع الإلكترونية. نحوّل الأفكار إلى تجارب رقمية احترافية تجمع بين الإبداع والتكنولوجيا.">
+<meta name="keywords" content="Qaloryx Studio, تصميم مواقع, تطوير مواقع, متاجر إلكترونية, منصات تعليمية, صفحات هبوط, SEO, تحسين محركات البحث, استوديو رقمي, تصميم ويب, مصر">
+<meta name="author" content="Qaloryx Studio">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="format-detection" content="telephone=no">
+
+<link rel="canonical" href="https://qaloryx-studio.vercel.app/">
+
 <meta property="og:type" content="website">
-<meta property="og:title" content="WEBORA | حيث تتحول الأفكار إلى مشاريع رقمية">
-<meta property="og:description" content="استوديو رقمي لتصميم وتطوير المواقع الإلكترونية للمشروعات الصغيرة والمدرسين والمطاعم والمتاجر.">
+<meta property="og:site_name" content="Qaloryx Studio">
+<meta property="og:title" content="Qaloryx Studio — تصميم وتطوير المواقع الإلكترونية">
+<meta property="og:description" content="نحوّل الأفكار إلى تجارب رقمية احترافية تجمع بين الإبداع والتكنولوجيا.">
+<meta property="og:url" content="https://qaloryx-studio.vercel.app/">
+<meta property="og:image" content="https://qaloryx-studio.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@qaloryxstudio">
+<meta name="twitter:creator" content="@qaloryxstudio">
+<meta name="twitter:title" content="Qaloryx Studio — تصميم وتطوير المواقع الإلكترونية">
+<meta name="twitter:description" content="نحوّل الأفكار إلى تجارب رقمية احترافية.">
+<meta name="twitter:image" content="https://qaloryx-studio.vercel.app/og-image.jpg">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='34' font-weight='bold' fill='white' text-anchor='middle'%3EQ%3C/text%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.json">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://qaloryx-studio.vercel.app/#organization",
+      "name": "Qaloryx Studio",
+      "url": "https://qaloryx-studio.vercel.app/",
+      "description": "استوديو متخصص في تصميم وتطوير المواقع الإلكترونية، نحوّل الأفكار إلى تجارب رقمية احترافية.",
+      "slogan": "Turning Ideas Into Digital Experiences",
+      "email": "amradelamradelali0@gmail.com",
+      "telephone": "+201101757696",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "EG",
+        "addressRegion": "Cairo"
+      },
+      "sameAs": [
+        "https://www.instagram.com/qaloryx/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://qaloryx-studio.vercel.app/#website",
+      "url": "https://qaloryx-studio.vercel.app/",
+      "name": "Qaloryx Studio",
+      "publisher": { "@id": "https://qaloryx-studio.vercel.app/#organization" },
+      "inLanguage": ["ar", "en"]
+    }
+  ]
+}
+</script>
+
 <style>
-:root{
-  --navy:#0B1020;
-  --navy-2:#121A31;
-  --sky:#38BDF8;
-  --blue:#0284C7;
-  --white:#FFFFFF;
-  --gray:#A7B4C9;
-  --line:rgba(167,180,201,.18);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{
-  font-family:'Cairo',Tahoma,Arial,sans-serif;
-  background:var(--navy);
-  color:var(--white);
-  line-height:1.8;
-  font-size:16px;
-}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+/* ============================================================
+   QALORYX STUDIO — DESIGN SYSTEM
+   ============================================================ */
 
-/* الهيدر */
-.top{
-  position:sticky;top:0;z-index:10;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:12px 20px;
-  background:rgba(11,16,32,.92);
-  border-bottom:1px solid var(--line);
-  backdrop-filter:blur(8px);
-}
-.logo{font-weight:800;font-size:22px;letter-spacing:1px;direction:ltr}
-.logo span{color:var(--sky)}
-.menu-btn{
-  background:none;border:1px solid var(--line);color:var(--white);
-  font-size:22px;width:44px;height:44px;border-radius:10px;cursor:pointer;
-}
-nav{
-  display:none;position:absolute;top:100%;right:0;left:0;
-  flex-direction:column;gap:4px;padding:12px 20px 20px;
-  background:var(--navy-2);border-bottom:1px solid var(--line);
-}
-nav.open{display:flex}
-nav a{padding:10px 0;color:var(--gray)}
-nav a:hover{color:var(--white)}
-.nav-cta{color:var(--navy)!important;background:var(--sky);border-radius:10px;text-align:center;font-weight:600;margin-top:6px}
-
-/* الهيرو */
-.hero{
-  display:grid;gap:36px;
-  padding:48px 20px 56px;
-  max-width:1100px;margin:0 auto;
-}
-.hero h1{font-size:clamp(30px,7vw,52px);line-height:1.35;font-weight:800}
-.hero p{color:var(--gray);margin:16px 0 24px;max-width:34em}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-
-.btn{
-  display:inline-block;padding:12px 24px;border-radius:12px;
-  font:inherit;font-weight:600;cursor:pointer;border:2px solid transparent;
-  text-align:center;
-}
-.btn.primary{background:var(--sky);color:var(--navy)}
-.btn.primary:hover{background:var(--white)}
-.btn.ghost{border-color:var(--line);color:var(--white)}
-.btn.ghost:hover{border-color:var(--sky);color:var(--sky)}
-
-/* نافذة المتصفح: العنصر المميز في الصفحة */
-.browser{
-  direction:ltr;
-  border:1px solid var(--line);border-radius:16px;overflow:hidden;
-  background:var(--navy-2);
-  box-shadow:0 0 0 6px rgba(56,189,248,.06),0 30px 60px rgba(0,0,0,.45);
-}
-.browser-bar{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line)}
-.browser-bar i{width:10px;height:10px;border-radius:50%;background:var(--gray);opacity:.5}
-.browser-bar span{margin-left:12px;font-size:13px;color:var(--gray);background:var(--navy);padding:2px 14px;border-radius:20px}
-.browser-body{padding:22px;display:grid;gap:12px}
-.mock-title{height:22px;width:60%;border-radius:6px;background:var(--sky)}
-.mock-line{height:10px;border-radius:6px;background:var(--line)}
-.mock-line.short{width:55%}
-.mock-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0}
-.mock-grid b{height:70px;border-radius:10px;background:var(--navy);border:1px solid var(--line)}
-.mock-grid b:first-child{border-color:var(--blue)}
-.mock-btn{height:34px;width:110px;border-radius:9px;background:var(--blue)}
-@media (prefers-reduced-motion:no-preference){
-  .mock-title{animation:grow 1.2s ease-out both}
-  @keyframes grow{from{width:0}to{width:60%}}
+:root, [data-theme="dark"] {
+  --bg: #07070d;
+  --bg-2: #0c0c16;
+  --surface: rgba(255,255,255,.04);
+  --surface-hover: rgba(255,255,255,.07);
+  --surface-strong: rgba(255,255,255,.09);
+  --border: rgba(255,255,255,.08);
+  --border-strong: rgba(255,255,255,.16);
+  --text: #ececf4;
+  --text-muted: #9394ab;
+  --text-dim: #5c5c75;
+  --primary: #7c5cff;
+  --primary-soft: #a78bfa;
+  --accent: #22d3ee;
+  --pink: #ec4899;
+  --success: #22c55e;
+  --grad: linear-gradient(135deg, #7c5cff 0%, #22d3ee 100%);
+  --shadow-lg: 0 30px 70px -25px rgba(0,0,0,.85);
+  --shadow-md: 0 18px 45px -18px rgba(0,0,0,.7);
+  --shadow-primary: 0 14px 36px -12px rgba(124,92,255,.9);
+  --orb-opacity: .35;
+  --grid-opacity: .025;
 }
 
-/* الأقسام */
-.section{padding:56px 20px;max-width:1100px;margin:0 auto}
-.section.alt{max-width:none;background:var(--navy-2);border-block:1px solid var(--line)}
-.section.alt>*{max-width:1060px;margin-inline:auto}
-.section h2{font-size:28px;font-weight:800;margin-bottom:6px}
-.lead{color:var(--gray);margin-bottom:28px}
-.note{margin-top:24px;color:var(--gray);border-right:3px solid var(--sky);padding-right:14px}
-
-.cards{display:grid;gap:14px}
-.card{
-  background:var(--navy-2);border:1px solid var(--line);
-  border-radius:14px;padding:20px;
-}
-.section.alt .card{background:var(--navy)}
-.card h3{font-size:18px;margin-bottom:4px}
-.card p{color:var(--gray);font-size:15px}
-.card.empty{border-style:dashed}
-.tag{
-  display:inline-block;font-size:13px;padding:0 12px;border-radius:20px;
-  border:1px solid var(--line);color:var(--gray);margin-bottom:10px;
-}
-.tag.dev{border-color:var(--sky);color:var(--sky)}
-
-/* خطوات العمل: ترتيب حقيقي فعلاً */
-.steps{list-style:none;counter-reset:s;display:grid;gap:16px;margin-top:20px}
-.steps li{
-  counter-increment:s;position:relative;
-  padding-right:56px;
-}
-.steps li::before{
-  content:counter(s);position:absolute;right:0;top:2px;
-  width:38px;height:38px;border-radius:50%;
-  display:grid;place-items:center;font-weight:800;
-  background:var(--blue);color:var(--white);
-}
-.steps b{display:block;font-size:18px}
-.steps span{color:var(--gray)}
-
-/* النموذج */
-.form{display:grid;gap:16px;max-width:560px}
-.form label{display:grid;gap:6px;font-weight:600}
-input,select,textarea{
-  font:inherit;color:var(--white);
-  background:var(--navy);border:1px solid var(--line);
-  border-radius:10px;padding:12px 14px;width:100%;
-}
-input:focus,select:focus,textarea:focus{border-color:var(--sky);outline:none}
-.error{color:#FCA5A5;min-height:1.5em;font-size:15px}
-
-/* الفوتر */
-.foot{
-  display:grid;gap:2px;justify-items:center;text-align:center;
-  padding:32px 20px;color:var(--gray);border-top:1px solid var(--line);
-}
-.foot strong{color:var(--white);letter-spacing:1px}
-.foot .wa{margin:10px 0;color:var(--navy)}
-
-/* الشاشات الأكبر */
-@media (min-width:760px){
-  .menu-btn{display:none}
-  nav{display:flex!important;position:static;flex-direction:row;align-items:center;gap:22px;padding:0;background:none;border:0}
-  .nav-cta{padding:6px 18px;margin:0}
-  .hero{grid-template-columns:1.1fr .9fr;align-items:center;padding-top:80px}
-  .cards{grid-template-columns:repeat(3,1fr)}
-  .cards.two{grid-template-columns:repeat(2,1fr)}
-  .steps{grid-template-columns:repeat(4,1fr)}
+[data-theme="light"] {
+  --bg: #fafafc;
+  --bg-2: #f0f0f6;
+  --surface: #ffffff;
+  --surface-hover: #f6f6fb;
+  --surface-strong: #eef0f8;
+  --border: rgba(10,10,30,.09);
+  --border-strong: rgba(10,10,30,.16);
+  --text: #0a0a14;
+  --text-muted: #55556e;
+  --text-dim: #9294ac;
+  --primary: #6d4aff;
+  --primary-soft: #7c5cff;
+  --accent: #0891b2;
+  --pink: #db2777;
+  --success: #16a34a;
+  --grad: linear-gradient(135deg, #6d4aff 0%, #0891b2 100%);
+  --shadow-lg: 0 30px 70px -30px rgba(30,30,80,.25);
+  --shadow-md: 0 18px 45px -22px rgba(30,30,80,.18);
+  --shadow-primary: 0 14px 36px -14px rgba(109,74,255,.55);
+  --orb-opacity: .18;
+  --grid-opacity: .04;
 }
 
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: 'Tajawal', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color .35s ease, color .35s ease;
+  min-height: 100vh;
+}
+html[lang="en"] body { font-family: 'Inter', system-ui, sans-serif; }
+html[lang="en"] h1, html[lang="en"] h2, html[lang="en"] h3, html[lang="en"] h4 { font-family: 'Space Grotesk', 'Inter', sans-serif; letter-spacing: -.5px; }
+img, svg, video { display: block; max-width: 100%; }
+a { text-decoration: none; color: inherit; }
+ul, ol { list-style: none; }
+button, input, textarea, select { font-family: inherit; font-size: inherit; color: inherit; }
+button { cursor: pointer; border: none; background: none; }
+::selection { background: var(--primary); color: #fff; }
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; border-radius: 4px; }
+
+.container { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: 24px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.skip-link { position: fixed; top: -100px; inset-inline-start: 16px; z-index: 9999; padding: 12px 20px; background: var(--primary); color: #fff; border-radius: 10px; font-weight: 700; transition: top .3s; }
+.skip-link:focus { top: 16px; }
+
+.grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
+
+.bg-fx { position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
+.orb { position: absolute; border-radius: 50%; filter: blur(110px); opacity: var(--orb-opacity); transition: opacity .5s; }
+.orb-1 { width: 520px; height: 520px; background: #7c5cff; top: -180px; inset-inline-end: -120px; animation: float1 18s ease-in-out infinite; }
+.orb-2 { width: 460px; height: 460px; background: #22d3ee; bottom: -160px; inset-inline-start: -140px; opacity: calc(var(--orb-opacity) * .6); animation: float2 22s ease-in-out infinite; }
+.orb-3 { width: 380px; height: 380px; background: #ec4899; top: 45%; inset-inline-start: 45%; opacity: calc(var(--orb-opacity) * .4); animation: float3 26s ease-in-out infinite; }
+@keyframes float1 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-60px,70px) scale(1.15); } }
+@keyframes float2 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(70px,-60px) scale(1.1); } }
+@keyframes float3 { 0%,100% { transform: translate(-50%,-50%) scale(1); } 50% { transform: translate(-40%,-60%) scale(1.2); } }
+
+.grid-lines { position: fixed; inset: 0; z-index: -1; pointer-events: none; background-image: linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px); background-size: 64px 64px; opacity: var(--grid-opacity); mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 20%, transparent 75%); -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 20%, transparent 75%); }
+
+.site-header { position: fixed; top: 0; inset-inline: 0; z-index: 100; transition: padding .35s cubic-bezier(.4,0,.2,1), background .35s, border-color .35s, backdrop-filter .35s; padding: 18px 0; }
+.site-header.scrolled { padding: 10px 0; background: rgba(7,7,13,.78); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); }
+[data-theme="light"] .site-header.scrolled { background: rgba(250,250,252,.85); }
+
+.nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.logo { display: flex; align-items: center; gap: 11px; font-weight: 800; font-size: 1.25rem; letter-spacing: -.4px; flex-shrink: 0; cursor: pointer; }
+.logo-mark { width: 40px; height: 40px; border-radius: 12px; background: var(--grad); display: grid; place-items: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.15rem; color: #fff; box-shadow: var(--shadow-primary); position: relative; overflow: hidden; }
+.logo-mark::after { content: ''; position: absolute; inset: 0; background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.5) 50%, transparent 70%); transform: translateX(-120%); animation: shine 5s ease-in-out infinite; }
+@keyframes shine { 0%,70% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+.logo-text { font-family: 'Space Grotesk', sans-serif; }
+.logo-text span { color: var(--text-muted); font-weight: 500; }
+
+.nav-menu { display: flex; align-items: center; gap: 4px; }
+.nav-menu a { padding: 9px 14px; border-radius: 10px; font-size: .93rem; font-weight: 500; color: var(--text-muted); transition: all .25s; position: relative; cursor: pointer; }
+.nav-menu a:hover { color: var(--text); background: var(--surface-hover); }
+.nav-menu a.active { color: var(--text); }
+.nav-menu a.active::after { content: ''; position: absolute; bottom: 2px; inset-inline-start: 50%; transform: translateX(-50%); width: 16px; height: 2px; border-radius: 2px; background: var(--grad); }
+
+.nav-actions { display: flex; align-items: center; gap: 8px; }
+.icon-btn { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); transition: all .25s; }
+.icon-btn:hover { background: var(--surface-hover); color: var(--text); border-color: var(--border-strong); }
+.icon-btn svg { width: 18px; height: 18px; }
+
+.back-btn { display: none; width: auto; padding: 0 14px; font-weight: 700; font-size: .82rem; gap: 6px; align-items: center; }
+.back-btn svg { transition: transform .3s; }
+html[dir="rtl"] .back-btn svg { transform: scaleX(-1); }
+
+.lang-toggle { width: auto; padding: 0 14px; font-weight: 700; font-size: .82rem; letter-spacing: .5px; gap: 6px; }
+[data-theme="dark"] .sun-icon { display: block; }
+[data-theme="dark"] .moon-icon { display: none; }
+[data-theme="light"] .sun-icon { display: none; }
+[data-theme="light"] .moon-icon { display: block; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 13px 24px; border-radius: 12px; font-weight: 700; font-size: .93rem; transition: all .3s cubic-bezier(.4,0,.2,1); white-space: nowrap; position: relative; overflow: hidden; cursor: pointer; }
+.btn-primary { background: var(--grad); color: #fff; box-shadow: var(--shadow-primary); }
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 20px 44px -14px rgba(124,92,255,1); }
+.btn-ghost { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+.btn-ghost:hover { background: var(--surface-hover); border-color: var(--border-strong); transform: translateY(-3px); }
+.btn-sm { padding: 10px 18px; font-size: .85rem; border-radius: 10px; }
+
+.burger { display: none; width: 40px; height: 40px; border-radius: 11px; background: var(--surface); border: 1px solid var(--border); place-items: center; position: relative; }
+.burger span { display: block; width: 18px; height: 2px; background: var(--text); border-radius: 2px; transition: .3s; position: relative; }
+.burger span::before, .burger span::after { content: ''; position: absolute; inset-inline-start: 0; width: 18px; height: 2px; background: var(--text); border-radius: 2px; transition: .3s; }
+.burger span::before { top: -6px; }
+.burger span::after { top: 6px; }
+.burger[aria-expanded="true"] span { background: transparent; }
+.burger[aria-expanded="true"] span::before { top: 0; transform: rotate(45deg); }
+.burger[aria-expanded="true"] span::after { top: 0; transform: rotate(-45deg); }
+
+main { padding-top: 76px; min-height: calc(100vh - 76px); }
+.page { display: none; animation: pageIn .45s cubic-bezier(.4,0,.2,1); }
+.page.active { display: block; }
+@keyframes pageIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+.section { padding: 100px 0; position: relative; }
+.section-sm { padding: 60px 0; }
+.section-head { text-align: center; max-width: 760px; margin: 0 auto 56px; }
+.section-label { display: inline-block; font-size: .76rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--primary-soft); margin-bottom: 14px; font-family: 'Space Grotesk', sans-serif; }
+.section-head h2 { font-size: clamp(1.85rem, 3.4vw, 2.7rem); font-weight: 900; letter-spacing: -1px; line-height: 1.3; margin-bottom: 16px; }
+.section-head p { color: var(--text-muted); font-size: 1.02rem; line-height: 1.9; }
+
+.hero { padding: 80px 0 90px; }
+.hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 60px; align-items: center; }
+.badge { display: inline-flex; align-items: center; gap: 9px; padding: 7px 15px 7px 8px; border-radius: 100px; background: rgba(124,92,255,.1); border: 1px solid rgba(124,92,255,.28); font-size: .82rem; font-weight: 500; color: var(--primary-soft); margin-bottom: 24px; }
+.badge-dot { width: 22px; height: 22px; border-radius: 50%; background: var(--grad); display: grid; place-items: center; font-size: .65rem; color: #fff; animation: pulse 2.5s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(124,92,255,.6); } 50% { box-shadow: 0 0 0 8px rgba(124,92,255,0); } }
+
+.hero h1 { font-size: clamp(2.3rem, 5vw, 3.9rem); font-weight: 900; line-height: 1.18; letter-spacing: -1.5px; margin-bottom: 22px; }
+.hero .lead { font-size: clamp(1rem, 1.4vw, 1.13rem); color: var(--text-muted); max-width: 560px; margin-bottom: 34px; line-height: 1.9; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+.hero-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { padding: 6px 13px; border-radius: 100px; font-size: .78rem; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); }
+
+/* Hero visual - realistic mockup */
+.hero-visual { position: relative; perspective: 1400px; }
+.mockup { position: relative; border-radius: 16px; overflow: hidden; background: #111; border: 1px solid var(--border-strong); box-shadow: var(--shadow-lg); transform: rotateY(-9deg) rotateX(4deg); transition: transform .7s cubic-bezier(.4,0,.2,1); }
+.hero-visual:hover .mockup { transform: rotateY(-2deg) rotateX(1deg); }
+.mockup-bar { display: flex; align-items: center; gap: 7px; padding: 12px 16px; background: #1a1a1a; border-bottom: 1px solid #333; }
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.dot.r { background: #ff5f57; } .dot.y { background: #febc2e; } .dot.g { background: #28c840; }
+.mockup-url { flex: 1; margin-inline-start: 12px; padding: 5px 12px; border-radius: 7px; background: #2a2a2a; font-size: .7rem; color: #aaa; font-family: 'Space Grotesk', sans-serif; direction: ltr; text-align: left; }
+.mockup-body { padding: 0; display: flex; flex-direction: column; background: #0d0d0d; color: #fff; }
+.mock-hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop') center/cover; padding: 40px 20px; text-align: center; border-bottom: 1px solid #222; }
+.mock-hero h3 { font-family: 'Tajawal', sans-serif; font-size: 1.5rem; font-weight: 800; margin-bottom: 8px; color: #fff; }
+.mock-hero p { font-size: 0.8rem; color: #ccc; margin-bottom: 15px; }
+.mock-btn { display: inline-block; padding: 8px 20px; background: #e11d48; color: #fff; font-weight: bold; border-radius: 30px; font-size: 0.8rem; text-decoration: none; }
+.mock-content { padding: 15px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mock-item { background: #1a1a1a; padding: 10px; border-radius: 8px; border: 1px solid #2a2a2a; display: flex; align-items: center; gap: 10px; }
+.mock-item div { width: 30px; height: 30px; border-radius: 50%; background: #333; }
+.mock-item span { font-size: 0.7rem; color: #aaa; font-weight: 500; }
+
+.float-card { position: absolute; padding: 12px 15px; border-radius: 13px; background: var(--bg-2); border: 1px solid var(--border-strong); backdrop-filter: blur(14px); box-shadow: var(--shadow-md); display: flex; align-items: center; gap: 10px; font-size: .8rem; font-weight: 600; z-index: 3; animation: bob 5s ease-in-out infinite; }
+.float-card .ic { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; font-size: .85rem; }
+.fc-1 { top: 8%; inset-inline-start: -6%; animation-delay: 0s; }
+.fc-1 .ic { background: rgba(34,211,238,.16); color: var(--accent); }
+.fc-2 { bottom: 14%; inset-inline-end: -8%; animation-delay: 1.5s; }
+.fc-2 .ic { background: rgba(124,92,255,.16); color: var(--primary-soft); }
+.fc-3 { bottom: -4%; inset-inline-start: 6%; animation-delay: 2.8s; }
+.fc-3 .ic { background: rgba(236,72,153,.16); color: var(--pink); }
+.float-card small { display: block; color: var(--text-muted); font-weight: 400; font-size: .7rem; line-height: 1.3; }
+@keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.service { position: relative; padding: 32px 26px; border-radius: 20px; background: var(--surface); border: 1px solid var(--border); transition: all .4s cubic-bezier(.4,0,.2,1); overflow: hidden; }
+.service::before { content: ''; position: absolute; inset: 0; border-radius: 20px; padding: 1px; background: var(--grad); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: 0; transition: opacity .4s; pointer-events: none; }
+.service:hover { transform: translateY(-7px); background: var(--surface-hover); box-shadow: var(--shadow-md); }
+.service:hover::before { opacity: 1; }
+.service-icon { width: 54px; height: 54px; border-radius: 15px; display: grid; place-items: center; background: rgba(124,92,255,.14); border: 1px solid rgba(124,92,255,.24); color: var(--primary-soft); margin-bottom: 20px; transition: all .4s; }
+.service:hover .service-icon { background: var(--grad); color: #fff; transform: rotate(-8deg) scale(1.05); border-color: transparent; box-shadow: var(--shadow-primary); }
+.service h3 { font-size: 1.18rem; font-weight: 800; margin-bottom: 9px; }
+.service p { color: var(--text-muted); font-size: .93rem; line-height: 1.85; }
+.service-num { position: absolute; top: 18px; inset-inline-end: 24px; font-family: 'Space Grotesk', sans-serif; font-size: 2.5rem; font-weight: 700; color: rgba(255,255,255,.04); line-height: 1; pointer-events: none; }
+
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.why-copy h2 { font-size: clamp(1.85rem, 3.4vw, 2.6rem); font-weight: 900; letter-spacing: -1px; line-height: 1.3; margin-bottom: 16px; }
+.why-copy > p { color: var(--text-muted); margin-bottom: 26px; line-height: 1.9; }
+.feature-list { display: flex; flex-direction: column; gap: 10px; }
+.feature { display: flex; gap: 16px; padding: 20px; border-radius: 15px; border: 1px solid transparent; transition: all .3s; }
+.feature:hover { background: var(--surface); border-color: var(--border); }
+.feature-ic { flex-shrink: 0; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: rgba(34,211,238,.12); border: 1px solid rgba(34,211,238,.22); color: var(--accent); }
+.feature:nth-child(2) .feature-ic { background: rgba(124,92,255,.12); border-color: rgba(124,92,255,.22); color: var(--primary-soft); }
+.feature:nth-child(3) .feature-ic { background: rgba(236,72,153,.12); border-color: rgba(236,72,153,.22); color: var(--pink); }
+.feature:nth-child(4) .feature-ic { background: rgba(34,197,94,.12); border-color: rgba(34,197,94,.22); color: var(--success); }
+.feature h4 { font-size: 1.02rem; font-weight: 700; margin-bottom: 4px; }
+.feature p { color: var(--text-muted); font-size: .88rem; line-height: 1.75; }
+
+.stats-card { padding: 40px 32px; border-radius: 24px; background: linear-gradient(160deg, rgba(124,92,255,.14), rgba(34,211,238,.06)); border: 1px solid var(--border-strong); position: relative; overflow: hidden; }
+.stats-card::before { content: ''; position: absolute; width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(circle, rgba(124,92,255,.3), transparent 70%); top: -120px; inset-inline-end: -80px; filter: blur(30px); }
+.stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; position: relative; z-index: 1; }
+.stat { text-align: center; }
+.stat .num { font-family: 'Space Grotesk', sans-serif; font-size: 2.7rem; font-weight: 700; line-height: 1; margin-bottom: 6px; background: var(--grad); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.stat .lbl { font-size: .82rem; color: var(--text-muted); font-weight: 500; }
+
+.process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position: relative; }
+.process-grid::before { content: ''; position: absolute; top: 37px; inset-inline: 8%; height: 2px; background: linear-gradient(90deg, transparent, rgba(124,92,255,.5), rgba(34,211,238,.5), transparent); z-index: 0; }
+.step { position: relative; z-index: 1; text-align: center; padding: 0 8px; }
+.step-num { width: 74px; height: 74px; border-radius: 50%; margin: 0 auto 20px; display: grid; place-items: center; font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; font-weight: 700; background: var(--bg); border: 1px solid var(--border-strong); color: var(--primary-soft); transition: all .4s; }
+.step:hover .step-num { background: var(--grad); color: #fff; border-color: transparent; transform: scale(1.06); box-shadow: var(--shadow-primary); }
+.step h4 { font-size: 1.04rem; font-weight: 800; margin-bottom: 8px; }
+.step p { color: var(--text-muted); font-size: .86rem; line-height: 1.75; }
+
+.portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.work { position: relative; border-radius: 18px; overflow: hidden; aspect-ratio: 4/3; border: 1px solid var(--border); cursor: pointer; transition: all .5s cubic-bezier(.4,0,.2,1); display: flex; flex-direction: column; justify-content: flex-end; padding: 24px; isolation: isolate; text-align: start; width: 100%; color: #fff; }
+.work-bg { position: absolute; inset: 0; z-index: -1; transition: transform .7s cubic-bezier(.4,0,.2,1); }
+.work:hover .work-bg { transform: scale(1.09); }
+.work::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(7,7,13,.95) 8%, rgba(7,7,13,.35) 55%, transparent); }
+.work:hover { transform: translateY(-6px); border-color: var(--border-strong); box-shadow: var(--shadow-lg); }
+.w1 .work-bg { background: linear-gradient(140deg,#312e81,#0e7490); }
+.w2 .work-bg { background: linear-gradient(140deg,#7c2d12,#be123c); }
+.w3 .work-bg { background: linear-gradient(140deg,#164e63,#6d28d9); }
+.w4 .work-bg { background: linear-gradient(140deg,#065f46,#0e7490); }
+.w5 .work-bg { background: linear-gradient(140deg,#831843,#4c1d95); }
+.w6 .work-bg { background: linear-gradient(140deg,#1e3a8a,#0891b2); }
+.work-cat { display: inline-block; align-self: flex-start; padding: 5px 12px; border-radius: 100px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(8px); font-size: .72rem; font-weight: 600; margin-bottom: 10px; }
+.work h4 { font-size: 1.14rem; font-weight: 800; margin-bottom: 4px; }
+.work p { font-size: .83rem; color: rgba(236,236,244,.7); }
+.work-arrow { position: absolute; top: 20px; inset-inline-end: 20px; width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,.18); display: grid; place-items: center; opacity: 0; transform: translateY(-8px); transition: all .4s; }
+.work:hover .work-arrow { opacity: 1; transform: translateY(0); }
+
+.work-badge { position: absolute; top: 20px; inset-inline-start: 20px; padding: 4px 10px; border-radius: 20px; font-size: 0.7rem; font-weight: bold; background: rgba(234,179,8,0.9); color: #000; z-index: 2; }
+
+.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.post { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; transition: all .4s cubic-bezier(.4,0,.2,1); display: flex; flex-direction: column; text-align: start; width: 100%; color: inherit; cursor: pointer; }
+.post:hover { transform: translateY(-5px); border-color: var(--border-strong); box-shadow: var(--shadow-md); background: var(--surface-hover); }
+.post-cover { aspect-ratio: 16/9; position: relative; overflow: hidden; display: grid; place-items: center; font-size: 2.4rem; color: #fff; }
+.post:nth-child(1) .post-cover { background: linear-gradient(135deg,#4338ca,#0891b2); }
+.post:nth-child(2) .post-cover { background: linear-gradient(135deg,#be123c,#7c3aed); }
+.post:nth-child(3) .post-cover { background: linear-gradient(135deg,#0f766e,#4f46e5); }
+.post-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+.post-meta { display: flex; gap: 10px; font-size: .75rem; color: var(--text-muted); margin-bottom: 10px; }
+.post-meta span { display: inline-flex; align-items: center; gap: 4px; }
+.post h3 { font-size: 1.08rem; font-weight: 800; margin-bottom: 8px; line-height: 1.45; }
+.post p { color: var(--text-muted); font-size: .87rem; line-height: 1.8; flex: 1; }
+.post-more { margin-top: 14px; font-size: .85rem; font-weight: 700; color: var(--primary-soft); display: inline-flex; align-items: center; gap: 5px; }
+
+.cta-band { border-radius: 28px; padding: 60px 40px; text-align: center; position: relative; overflow: hidden; background: linear-gradient(135deg, rgba(124,92,255,.16), rgba(34,211,238,.09)); border: 1px solid var(--border-strong); }
+.cta-band::before { content: ''; position: absolute; width: 500px; height: 500px; border-radius: 50%; background: radial-gradient(circle, rgba(124,92,255,.35), transparent 65%); top: -250px; inset-inline-start: 50%; transform: translateX(-50%); filter: blur(20px); }
+.cta-band h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); font-weight: 900; letter-spacing: -1px; margin-bottom: 14px; position: relative; z-index: 1; }
+.cta-band p { color: var(--text-muted); max-width: 560px; margin: 0 auto 30px; font-size: 1rem; position: relative; z-index: 1; }
+.cta-band .hero-actions { justify-content: center; margin-bottom: 0; position: relative; z-index: 1; }
+
+.about-hero { text-align: center; max-width: 820px; margin: 0 auto 60px; }
+.about-hero h1 { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 900; letter-spacing: -1.5px; line-height: 1.2; margin-bottom: 20px; }
+.about-hero p { color: var(--text-muted); font-size: 1.08rem; line-height: 1.9; }
+.values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.value-card { padding: 30px 26px; border-radius: 18px; background: var(--surface); border: 1px solid var(--border); transition: all .35s; }
+.value-card:hover { background: var(--surface-hover); border-color: var(--border-strong); transform: translateY(-4px); }
+.value-num { font-family: 'Space Grotesk', sans-serif; font-size: 1.9rem; font-weight: 700; color: var(--primary-soft); margin-bottom: 12px; }
+.value-card h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 8px; }
+.value-card p { color: var(--text-muted); font-size: .9rem; line-height: 1.8; }
+
+.contact-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: start; }
+.contact-info h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 900; margin-bottom: 12px; }
+.contact-info > p { color: var(--text-muted); margin-bottom: 28px; line-height: 1.9; }
+.contact-item { display: flex; gap: 14px; align-items: center; padding: 16px 18px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); margin-bottom: 12px; transition: all .3s; }
+.contact-item:hover { background: var(--surface-hover); border-color: var(--border-strong); transform: translateX(-4px); }
+.contact-item .ic { width: 42px; height: 42px; border-radius: 11px; flex-shrink: 0; display: grid; place-items: center; background: rgba(124,92,255,.12); color: var(--primary-soft); border: 1px solid rgba(124,92,255,.22); }
+.contact-item .lbl { font-size: .74rem; color: var(--text-muted); margin-bottom: 1px; }
+.contact-item .val { font-weight: 600; font-size: .93rem; direction: ltr; text-align: start; unicode-bidi: plaintext; }
+html[dir="rtl"] .contact-item .val { text-align: end; }
+
+.form-card { padding: 32px; border-radius: 22px; background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow-md); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.field { margin-bottom: 16px; }
+.field label { display: block; font-size: .83rem; font-weight: 600; margin-bottom: 7px; }
+.field label .req { color: var(--pink); }
+.field input, .field textarea, .field select { width: 100%; padding: 12px 15px; border-radius: 11px; background: var(--bg-2); border: 1px solid var(--border); transition: all .25s; font-size: .92rem; outline: none; }
+[data-theme="light"] .field input, [data-theme="light"] .field textarea, [data-theme="light"] .field select { background: var(--surface-hover); }
+.field textarea { resize: vertical; min-height: 110px; line-height: 1.7; }
+.field input::placeholder, .field textarea::placeholder { color: var(--text-dim); }
+.field input:focus, .field textarea:focus, .field select:focus { border-color: rgba(124,92,255,.65); box-shadow: 0 0 0 4px rgba(124,92,255,.12); }
+.field select { appearance: none; cursor: pointer; padding-inline-end: 40px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239394ab' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 15px center; }
+html[dir="rtl"] .field select { background-position: left 15px center; }
+.field select option { background: var(--bg-2); color: var(--text); }
+.form-note { font-size: .76rem; color: var(--text-muted); text-align: center; margin-top: 12px; }
+.form-card .btn-primary { width: 100%; }
+.form-msg { display: none; margin-top: 12px; padding: 12px 15px; border-radius: 11px; font-size: .87rem; text-align: center; background: rgba(34,197,94,.12); border: 1px solid rgba(34,197,94,.3); color: var(--success); }
+.form-msg.show { display: block; animation: fadeUp .4s ease; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+.legal { max-width: 820px; margin-inline: auto; }
+.legal h1 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 900; letter-spacing: -1px; margin-bottom: 10px; }
+.legal .updated { color: var(--text-muted); font-size: .85rem; margin-bottom: 36px; }
+.legal h2 { font-size: 1.3rem; font-weight: 800; margin: 32px 0 12px; }
+.legal h3 { font-size: 1.08rem; font-weight: 700; margin: 22px 0 8px; }
+.legal p, .legal li { color: var(--text-muted); line-height: 1.9; margin-bottom: 12px; font-size: .96rem; }
+.legal ul { padding-inline-start: 22px; list-style: disc; }
+.legal a { color: var(--primary-soft); text-decoration: underline; text-underline-offset: 3px; }
+
+.site-footer { border-top: 1px solid var(--border); margin-top: 60px; padding: 56px 0 28px; background: linear-gradient(to bottom, transparent, rgba(124,92,255,.04)); }
+.footer-grid { display: grid; grid-template-columns: 1.7fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 44px; }
+.footer-brand p { color: var(--text-muted); font-size: .88rem; line-height: 1.85; margin: 16px 0 22px; max-width: 320px; }
+.socials { display: flex; gap: 9px; }
+.social { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); transition: all .3s; }
+.social:hover { background: var(--grad); color: #fff; border-color: transparent; transform: translateY(-3px); }
+.footer-col h3 { font-size: .9rem; font-weight: 700; margin-bottom: 16px; letter-spacing: .2px; }
+.footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+.footer-col a { color: var(--text-muted); font-size: .86rem; transition: all .25s; display: inline-block; cursor: pointer; }
+.footer-col a:hover { color: var(--text); transform: translateX(-3px); }
+html[dir="ltr"] .footer-col a:hover { transform: translateX(3px); }
+.footer-bottom { border-top: 1px solid var(--border); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; font-size: .82rem; color: var(--text-muted); }
+.footer-bottom .en { font-family: 'Space Grotesk', sans-serif; direction: ltr; }
+
+.modal { position: fixed; inset: 0; z-index: 1000; display: none; align-items: center; justify-content: center; padding: 20px; background: rgba(0,0,0,.65); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.modal.open { display: flex; animation: fadeIn .25s ease; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.modal-card { background: var(--bg-2); border: 1px solid var(--border-strong); border-radius: 22px; max-width: 720px; width: 100%; max-height: 88vh; overflow-y: auto; box-shadow: var(--shadow-lg); animation: modalIn .35s cubic-bezier(.4,0,.2,1); }
+@keyframes modalIn { from { opacity: 0; transform: translateY(20px) scale(.97); } to { opacity: 1; transform: none; } }
+.modal-head { padding: 22px 26px 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.modal-cat { font-size: .76rem; font-weight: 700; color: var(--primary-soft); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; display: block; }
+.modal-head h2 { font-size: 1.5rem; font-weight: 900; line-height: 1.35; }
+.modal-close { width: 36px; height: 36px; border-radius: 10px; flex-shrink: 0; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); transition: all .25s; }
+.modal-close:hover { background: var(--surface-hover); color: var(--text); }
+.modal-body { padding: 20px 26px 26px; }
+.modal-body p { color: var(--text-muted); line-height: 1.9; margin-bottom: 14px; font-size: .95rem; }
+.modal-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
+.modal-tags span { padding: 5px 12px; border-radius: 100px; font-size: .75rem; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); }
+
+.fab { position: fixed; bottom: 22px; z-index: 90; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; transition: all .3s; box-shadow: var(--shadow-md); }
+.fab-wa { inset-inline-start: 22px; background: #25d366; color: #fff; }
+.fab-wa:hover { transform: scale(1.08) rotate(6deg); box-shadow: 0 16px 38px -8px rgba(37,211,102,.7); }
+.fab-top { inset-inline-end: 22px; background: var(--bg-2); color: var(--text); border: 1px solid var(--border-strong); opacity: 0; pointer-events: none; transform: translateY(14px); backdrop-filter: blur(12px); }
+.fab-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
+.fab-top:hover { background: var(--primary); color: #fff; border-color: transparent; }
+
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s cubic-bezier(.4,0,.2,1), transform .7s cubic-bezier(.4,0,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+.reveal.d1 { transition-delay: .07s; } .reveal.d2 { transition-delay: .14s; }
+.reveal.d3 { transition-delay: .21s; } .reveal.d4 { transition-delay: .28s; }
+
+@media (max-width: 1080px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 50px; }
+  .hero-visual { max-width: 540px; margin-inline: auto; width: 100%; }
+  .mockup { transform: none; }
+  .why-grid { grid-template-columns: 1fr; gap: 40px; }
+  .process-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .process-grid::before { display: none; }
+  .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+  .blog-grid { grid-template-columns: repeat(2, 1fr); }
+  .values-grid { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+}
+
+@media (max-width: 860px) {
+  .nav-menu { position: fixed; top: 70px; inset-inline: 16px; flex-direction: column; align-items: stretch; gap: 4px; padding: 14px; border-radius: 18px; background: var(--bg-2); border: 1px solid var(--border-strong); box-shadow: var(--shadow-lg); opacity: 0; visibility: hidden; transform: translateY(-14px) scale(.98); transition: all .3s cubic-bezier(.4,0,.2,1); z-index: 99; }
+  .nav-menu.open { opacity: 1; visibility: visible; transform: none; }
+  .nav-menu a { padding: 12px 15px; border-radius: 11px; }
+  .nav-menu a.active::after { display: none; }
+  .nav-menu a.active { background: rgba(124,92,255,.14); }
+  .nav-cta { display: none; }
+  .burger { display: grid; }
+  .section { padding: 70px 0; }
+  .float-card { display: none; }
+  .cta-band { padding: 44px 24px; border-radius: 22px; }
+  .form-card { padding: 24px; }
+  .modal-head h2 { font-size: 1.25rem; }
+}
+
+@media (max-width: 600px) {
+  .container { padding-inline: 18px; }
+  .portfolio-grid, .blog-grid, .values-grid { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: 1fr; gap: 26px; }
+  .stats-grid { gap: 22px; }
+  .stat .num { font-size: 2.2rem; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .footer-bottom { justify-content: center; text-align: center; }
+  .hero-actions .btn { flex: 1; min-width: 140px; }
+  .fab { width: 46px; height: 46px; bottom: 16px; }
+  .fab-wa { inset-inline-start: 16px; }
+  .fab-top { inset-inline-end: 16px; }
+  .logo-text { font-size: 1.1rem; }
+  .modal-card { border-radius: 18px; }
+  .back-btn span { display: none; }
+  .back-btn { padding: 0 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  html { scroll-behavior: auto; }
+}
 </style>
 </head>
-<body>
 
-<header class="top">
-  <a href="#home" class="logo">WEB<span>ORA</span></a>
-  <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">☰</button>
-  <nav id="nav">
-    <a href="#services">الخدمات</a>
-    <a href="#process">طريقة العمل</a>
-    <a href="#work">الأعمال</a>
-    <a href="#contact" class="nav-cta">اطلب خدمة</a>
-  </nav>
+<body>
+<a href="#main" class="skip-link" data-i18n="skip_link"></a>
+
+<div class="bg-fx" aria-hidden="true">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+<div class="grid-lines" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container nav-inner">
+    <a class="logo" onclick="navigate('home')" aria-label="Qaloryx Studio — Home">
+      <span class="logo-mark" aria-hidden="true">Q</span>
+      <span class="logo-text">Qaloryx<span> Studio</span></span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-menu" id="navMenu">
+        <li><a onclick="navigate('home')" class="active" data-nav="home" data-i18n="nav_home"></a></li>
+        <li><a onclick="navigate('about')" data-nav="about" data-i18n="nav_about"></a></li>
+        <li><a onclick="navigate('services')" data-nav="services" data-i18n="nav_services"></a></li>
+        <li><a onclick="navigate('portfolio')" data-nav="portfolio" data-i18n="nav_portfolio"></a></li>
+        <li><a onclick="navigate('blog')" data-nav="blog" data-i18n="nav_blog"></a></li>
+        <li><a onclick="navigate('contact')" data-nav="contact" data-i18n="nav_contact"></a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="backBtn" class="icon-btn back-btn" onclick="goBack()" aria-label="رجوع">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span data-i18n="back_btn">السابق</span>
+      </button>
+
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle Theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="icon-btn lang-toggle" id="langToggle" aria-label="Toggle Language">
+        <span id="langLabel">EN</span>
+      </button>
+      <a onclick="navigate('contact')" class="btn btn-primary btn-sm nav-cta" data-i18n="nav_cta"></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+      </button>
+    </div>
+  </div>
 </header>
 
-<main id="home">
+<main id="main">
+  <!-- HOME PAGE -->
+  <section class="page active" id="page-home" data-page="home">
+    <div class="container">
+      <div class="hero">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="badge reveal">
+              <span class="badge-dot" aria-hidden="true">✦</span>
+              <span data-i18n="badge_home"></span>
+            </div>
+            <h1 class="reveal d1" data-i18n-html="hero_title"></h1>
+            <p class="lead reveal d2" data-i18n="hero_lead"></p>
+            <div class="hero-actions reveal d3">
+              <a onclick="navigate('contact')" class="btn btn-primary">
+                <span data-i18n="start_project"></span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a onclick="navigate('portfolio')" class="btn btn-ghost">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                <span data-i18n="view_work"></span>
+              </a>
+            </div>
+            <ul class="hero-tags reveal d4">
+              <li class="tag" data-i18n="tag_corporate"></li>
+              <li class="tag" data-i18n="tag_ecommerce"></li>
+              <li class="tag" data-i18n="tag_education"></li>
+              <li class="tag" data-i18n="tag_landing"></li>
+            </ul>
+          </div>
 
-  <section class="hero">
-    <div class="hero-text">
-      <h1>موقعك على الإنترنت،<br>جاهز من فكرة بسيطة.</h1>
-      <p>WEBORA استوديو لتصميم وتطوير المواقع. بنبني موقع واضح وسريع ويشتغل كويس على الموبايل، من غير ما تحتاج تفهم في البرمجة.</p>
-      <div class="hero-actions">
-        <a href="#contact" class="btn primary">اطلب موقعك</a>
-        <a href="#services" class="btn ghost">شوف الخدمات</a>
+          <div class="hero-visual reveal d2" aria-hidden="true">
+            <div class="mockup">
+              <div class="mockup-bar">
+                <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                <div class="mockup-url">qaloryx-studio.vercel.app</div>
+              </div>
+              <div class="mockup-body">
+                <div class="mock-hero">
+                  <h3>مطعم الشيف الذهبي</h3>
+                  <p>أشهى المأكولات الشرقية والغربية</p>
+                  <a href="#" class="mock-btn">اطلب الآن</a>
+                </div>
+                <div class="mock-content">
+                  <div class="mock-item"><div></div><span>وجبة مشوية</span></div>
+                  <div class="mock-item"><div></div><span>بيتزا إيطالية</span></div>
+                  <div class="mock-item"><div></div><span>حلويات شرقية</span></div>
+                  <div class="mock-item"><div></div><span>مشروبات طازجة</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="float-card fc-1">
+              <div class="ic">⚡</div>
+              <div><span data-i18n="float1_title"></span><small data-i18n="float1_sub"></small></div>
+            </div>
+            <div class="float-card fc-2">
+              <div class="ic">◈</div>
+              <div><span data-i18n="float2_title"></span><small data-i18n="float2_sub"></small></div>
+            </div>
+            <div class="float-card fc-3">
+              <div class="ic">★</div>
+              <div><span data-i18n="float3_title"></span><small data-i18n="float3_sub"></small></div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
 
-    <div class="browser" aria-hidden="true">
-      <div class="browser-bar"><i></i><i></i><i></i><span>yoursite.com</span></div>
-      <div class="browser-body">
-        <div class="mock-title"></div>
-        <div class="mock-line"></div>
-        <div class="mock-line short"></div>
-        <div class="mock-grid"><b></b><b></b><b></b></div>
-        <div class="mock-btn"></div>
+    <div class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Our Services</span>
+          <h2 data-i18n-html="services_title"></h2>
+          <p data-i18n="services_desc"></p>
+        </div>
+        <div class="services-grid" id="servicesGridHome"></div>
+        <div style="text-align:center;margin-top:32px" class="reveal">
+          <a onclick="navigate('services')" class="btn btn-ghost">
+            <span data-i18n="all_services"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-copy reveal">
+            <span class="section-label">Why Qaloryx</span>
+            <h2 data-i18n-html="why_title"></h2>
+            <p data-i18n="why_desc"></p>
+            <div class="feature-list" id="featureList"></div>
+          </div>
+          <div class="stats-card reveal d2">
+            <div class="stats-grid">
+              <div class="stat"><div class="num"><span class="counter" data-target="120">0</span>+</div><div class="lbl" data-i18n="stat_projects"></div></div>
+              <div class="stat"><div class="num"><span class="counter" data-target="98">0</span>%</div><div class="lbl" data-i18n="stat_satisfaction"></div></div>
+              <div class="stat"><div class="num"><span class="counter" data-target="5">0</span>+</div><div class="lbl" data-i18n="stat_years"></div></div>
+              <div class="stat"><div class="num"><span class="counter" data-target="24">0</span>/7</div><div class="lbl" data-i18n="stat_support"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">How We Work</span>
+          <h2 data-i18n-html="process_title"></h2>
+          <p data-i18n="process_desc"></p>
+        </div>
+        <div class="process-grid" id="processGridHome"></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Our Work</span>
+          <h2 data-i18n-html="portfolio_title"></h2>
+          <p data-i18n="portfolio_desc"></p>
+        </div>
+        <div class="portfolio-grid" id="portfolioGridHome"></div>
+        <div style="text-align:center;margin-top:32px" class="reveal">
+          <a onclick="navigate('portfolio')" class="btn btn-ghost">
+            <span data-i18n="all_work"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section section-sm">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2 data-i18n-html="cta_title"></h2>
+          <p data-i18n="cta_desc"></p>
+          <div class="hero-actions">
+            <a onclick="navigate('contact')" class="btn btn-primary">
+              <span data-i18n="start_project"></span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://wa.me/201101757696" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="cta_whatsapp"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Blog</span>
+          <h2 data-i18n-html="blog_title"></h2>
+          <p data-i18n="blog_desc"></p>
+        </div>
+        <div class="blog-grid" id="blogGridHome"></div>
+        <div style="text-align:center;margin-top:32px" class="reveal">
+          <a onclick="navigate('blog')" class="btn btn-ghost">
+            <span data-i18n="all_posts"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="services" class="section">
-    <h2>الخدمات</h2>
-    <p class="lead">نبدأ بالمواقع، وكل خدمة بتتظبط حسب نشاطك.</p>
-    <div class="cards">
-      <article class="card"><h3>موقع تعريفي</h3><p>للشركات والمشروعات الصغيرة: نبذة، خدمات، وسيلة تواصل.</p></article>
-      <article class="card"><h3>موقع تعليمي</h3><p>للمدرسين والمراكز: عرض الدروس والمواد وملفات المراجعة.</p></article>
-      <article class="card"><h3>موقع مطعم</h3><p>قائمة الطعام والأسعار والصور ومعلومات التواصل.</p></article>
-      <article class="card"><h3>متجر عرض منتجات</h3><p>صفحات منتجات وتصنيفات منظمة وسهلة التصفح.</p></article>
-      <article class="card"><h3>موقع شخصي</h3><p>سيرة ذاتية ومهارات ومعرض أعمال لك.</p></article>
-      <article class="card"><h3>صفحة هبوط</h3><p>صفحة واحدة تركز على منتج أو خدمة أو حملة.</p></article>
-    </div>
-    <p class="note">السعر بيتحدد حسب حجم المشروع، وبنتفق عليه بوضوح قبل ما نبدأ.</p>
-    <p class="note">عندك موقع قديم؟ نقدر نحسّن تصميمه ونصلح مشاكله ونخليه يشتغل كويس على الموبايل.</p>
-  </section>
-
-  <section id="process" class="section alt">
-    <h2>طريقة العمل</h2>
-    <ol class="steps">
-      <li><b>تحكيلنا فكرتك</b><span>نفهم نشاطك وإنت عايز إيه بالظبط.</span></li>
-      <li><b>نتفق على التفاصيل</b><span>الصفحات، المميزات، التكلفة، وميعاد التسليم.</span></li>
-      <li><b>نصمم ونبرمج</b><span>تشوف النسخة وتقول ملاحظاتك.</span></li>
-      <li><b>نعدّل ونسلّم</b><span>نظبط التعديلات المتفق عليها ونسلمك الموقع.</span></li>
-    </ol>
-  </section>
-
-  <section id="work" class="section">
-    <h2>الأعمال</h2>
-    <p class="lead">بنوضح بصراحة إيه اللي اتنفذ وإيه اللي لسه تحت التطوير.</p>
-    <div class="cards two">
-      <article class="card">
-        <span class="tag dev">قيد التطوير</span>
-        <h3>BACADEMY</h3>
-        <p>منصة تعليمية لطلاب البكالوريا المصرية: دروس ومواد حسب الصف.</p>
-      </article>
-      <article class="card empty">
-        <span class="tag">قريبًا</span>
-        <h3>مشروعك هنا</h3>
-        <p>أول مشروعات العملاء هتتعرض في المكان ده بعد تسليمها.</p>
-      </article>
+  <!-- ABOUT PAGE -->
+  <section class="page" id="page-about" data-page="about">
+    <div class="section">
+      <div class="container">
+        <div class="about-hero reveal">
+          <span class="section-label">About Us</span>
+          <h1 data-i18n-html="about_h1"></h1>
+          <p data-i18n="about_lead"></p>
+        </div>
+        <div class="why-grid" style="margin-bottom:80px">
+          <div class="why-copy reveal">
+            <span class="section-label">Our Mission</span>
+            <h2 data-i18n-html="mission_title"></h2>
+            <p data-i18n="mission_p1" style="margin-bottom:16px"></p>
+            <p data-i18n="mission_p2"></p>
+          </div>
+          <div class="stats-card reveal d2">
+            <div class="stats-grid">
+              <div class="stat"><div class="num"><span class="counter" data-target="120">0</span>+</div><div class="lbl" data-i18n="stat_projects"></div></div>
+              <div class="stat"><div class="num"><span class="counter" data-target="98">0</span>%</div><div class="lbl" data-i18n="stat_satisfaction"></div></div>
+              <div class="stat"><div class="num"><span class="counter" data-target="5">0</span>+</div><div class="lbl" data-i18n="stat_years"></div></div>
+              <div class="stat"><div class="num"><span class="counter" data-target="24">0</span>/7</div><div class="lbl" data-i18n="stat_support"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="section-head reveal">
+          <span class="section-label">Our Values</span>
+          <h2 data-i18n-html="values_title"></h2>
+        </div>
+        <div class="values-grid" id="valuesGrid"></div>
+      </div>
     </div>
   </section>
 
-  <section id="contact" class="section alt">
-    <h2>اطلب خدمة</h2>
-    <p class="lead">املا البيانات دي وهتتفتح معاك رسالة واتساب جاهزة نبعتها لنا.</p>
-    <form id="orderForm" class="form" novalidate>
-      <label>اسمك
-        <input type="text" id="name" required placeholder="مثال: أحمد محمد">
-      </label>
-      <label>نوع الموقع
-        <select id="type">
-          <option>موقع تعريفي</option>
-          <option>موقع تعليمي</option>
-          <option>موقع مطعم</option>
-          <option>متجر عرض منتجات</option>
-          <option>موقع شخصي</option>
-          <option>صفحة هبوط</option>
-          <option>تطوير موقع موجود</option>
-          <option>غير ذلك</option>
-        </select>
-      </label>
-      <label>اوصف فكرتك
-        <textarea id="details" rows="4" required placeholder="اكتب نشاطك والصفحات أو المميزات اللي محتاجها"></textarea>
-      </label>
-      <p class="error" id="formError" role="alert"></p>
-      <button type="submit" class="btn primary">افتح واتساب وابعت الطلب</button>
-    </form>
+  <!-- SERVICES PAGE -->
+  <section class="page" id="page-services" data-page="services">
+    <div class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Our Services</span>
+          <h1 data-i18n-html="services_page_title" style="font-size:clamp(1.85rem,3.4vw,2.7rem);font-weight:900;letter-spacing:-1px;line-height:1.3;margin-bottom:16px"></h1>
+          <p data-i18n="services_page_desc"></p>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </div>
+    <div class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">How We Work</span>
+          <h2 data-i18n-html="process_title"></h2>
+          <p data-i18n="process_desc"></p>
+        </div>
+        <div class="process-grid" id="processGridServices"></div>
+      </div>
+    </div>
   </section>
 
+  <!-- PORTFOLIO PAGE -->
+  <section class="page" id="page-portfolio" data-page="portfolio">
+    <div class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Our Work</span>
+          <h1 data-i18n-html="portfolio_title" style="font-size:clamp(1.85rem,3.4vw,2.7rem);font-weight:900;letter-spacing:-1px;line-height:1.3;margin-bottom:16px"></h1>
+          <p data-i18n="portfolio_desc"></p>
+        </div>
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG PAGE -->
+  <section class="page" id="page-blog" data-page="blog">
+    <div class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Blog</span>
+          <h1 data-i18n-html="blog_title" style="font-size:clamp(1.85rem,3.4vw,2.7rem);font-weight:900;letter-spacing:-1px;line-height:1.3;margin-bottom:16px"></h1>
+          <p data-i18n="blog_desc"></p>
+        </div>
+        <div class="blog-grid" id="blogGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT PAGE -->
+  <section class="page" id="page-contact" data-page="contact">
+    <div class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Get In Touch</span>
+          <h1 data-i18n-html="contact_title" style="font-size:clamp(1.85rem,3.4vw,2.7rem);font-weight:900;letter-spacing:-1px;line-height:1.3;margin-bottom:16px"></h1>
+          <p data-i18n="contact_desc"></p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h2 data-i18n="contact_info_title"></h2>
+            <p data-i18n="contact_info_desc"></p>
+
+            <a href="mailto:amradelamradelali0@gmail.com" class="contact-item">
+              <div class="ic" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>
+              </div>
+              <div><div class="lbl" data-i18n="contact_email_lbl"></div><div class="val">amradelamradelali0@gmail.com</div></div>
+            </a>
+
+            <a href="tel:+201101757696" class="contact-item">
+              <div class="ic" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div><div class="lbl" data-i18n="contact_phone_lbl"></div><div class="val">01101757696</div></div>
+            </a>
+
+            <div class="contact-item">
+              <div class="ic" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div><div class="lbl" data-i18n="contact_location_lbl"></div><div class="val" style="direction:rtl;text-align:start" data-i18n="contact_location_val"></div></div>
+            </div>
+          </div>
+
+          <div class="form-card reveal d2">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="cf-name"><span data-i18n="form_name"></span> <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="cf-name" name="name" required autocomplete="name" data-i18n-placeholder="form_name_ph">
+                </div>
+                <div class="field">
+                  <label for="cf-email"><span data-i18n="form_email"></span> <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="cf-email" name="email" required autocomplete="email" data-i18n-placeholder="form_email_ph">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="cf-phone" data-i18n="form_phone"></label>
+                  <input type="tel" id="cf-phone" name="phone" autocomplete="tel" data-i18n-placeholder="form_phone_ph">
+                </div>
+                <div class="field">
+                  <label for="cf-service" data-i18n="form_service"></label>
+                  <select id="cf-service" name="service">
+                    <option value="" data-i18n="form_service_ph"></option>
+                    <option data-i18n="form_service_1"></option>
+                    <option data-i18n="form_service_2"></option>
+                    <option data-i18n="form_service_3"></option>
+                    <option data-i18n="form_service_4"></option>
+                    <option data-i18n="form_service_5"></option>
+                    <option data-i18n="form_service_6"></option>
+                    <option data-i18n="form_service_7"></option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="cf-message"><span data-i18n="form_message"></span> <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="cf-message" name="message" required data-i18n-placeholder="form_message_ph"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                <span data-i18n="form_submit"></span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </button>
+              <div class="form-msg" id="formMsg" role="status" aria-live="polite" data-i18n="form_success"></div>
+              <p class="form-note" data-i18n="form_note"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY PAGE -->
+  <section class="page" id="page-privacy" data-page="privacy">
+    <div class="section">
+      <div class="container">
+        <article class="legal reveal">
+          <h1 data-i18n="privacy_title"></h1>
+          <p class="updated" data-i18n="privacy_updated"></p>
+
+          <h2 data-i18n="privacy_h2_1"></h2>
+          <p data-i18n="privacy_p_1"></p>
+
+          <h2 data-i18n="privacy_h2_2"></h2>
+          <ul>
+            <li data-i18n="privacy_li_1"></li>
+            <li data-i18n="privacy_li_2"></li>
+            <li data-i18n="privacy_li_3"></li>
+          </ul>
+
+          <h2 data-i18n="privacy_h2_3"></h2>
+          <ul>
+            <li data-i18n="privacy_li_4"></li>
+            <li data-i18n="privacy_li_5"></li>
+            <li data-i18n="privacy_li_6"></li>
+          </ul>
+
+          <h2 data-i18n="privacy_h2_4"></h2>
+          <p data-i18n="privacy_p_2"></p>
+
+          <h2 data-i18n="privacy_h2_5"></h2>
+          <p data-i18n="privacy_p_3"></p>
+
+          <h2 data-i18n="privacy_h2_6"></h2>
+          <p data-i18n="privacy_p_4"></p>
+
+          <h2 data-i18n="privacy_h2_7"></h2>
+          <p data-i18n="privacy_p_5"></p>
+        </article>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer class="foot">
-  <strong>WEBORA</strong>
-  <a id="waLink" class="btn primary wa" href="#contact" target="_blank" rel="noopener">كلمنا على واتساب</a>
-  <span>حيث تتحول الأفكار إلى مشاريع رقمية</span>
-  <small>© <span id="year"></span> WEBORA</small>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" onclick="navigate('home')">
+          <span class="logo-mark" aria-hidden="true">Q</span>
+          <span class="logo-text">Qaloryx<span> Studio</span></span>
+        </a>
+        <p data-i18n="footer_desc"></p>
+        <div class="socials">
+          <!-- Instagram Only -->
+          <a href="https://www.instagram.com/qaloryx/" target="_blank" rel="noopener noreferrer" class="social" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-col">
+        <h3 data-i18n="footer_services"></h3>
+        <ul>
+          <li><a onclick="navigate('services')" data-i18n="tag_corporate"></a></li>
+          <li><a onclick="navigate('services')" data-i18n="tag_ecommerce"></a></li>
+          <li><a onclick="navigate('services')" data-i18n="tag_education"></a></li>
+          <li><a onclick="navigate('services')" data-i18n="tag_landing"></a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col">
+        <h3 data-i18n="footer_links"></h3>
+        <ul>
+          <li><a onclick="navigate('home')" data-i18n="nav_home"></a></li>
+          <li><a onclick="navigate('about')" data-i18n="nav_about"></a></li>
+          <li><a onclick="navigate('blog')" data-i18n="nav_blog"></a></li>
+          <li><a onclick="navigate('privacy')" data-i18n="footer_privacy"></a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col">
+        <h3 data-i18n="footer_contact"></h3>
+        <ul>
+          <li><a href="mailto:amradelamradelali0@gmail.com">amradelamradelali0@gmail.com</a></li>
+          <li><a href="tel:+201101757696">01101757696</a></li>
+          <li><a onclick="navigate('contact')" data-i18n="footer_consult"></a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© <span id="year"></span> Qaloryx Studio. <span data-i18n="footer_rights"></span></div>
+      <div class="en">Turning Ideas Into Digital Experiences.</div>
+    </div>
+  </div>
 </footer>
 
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="modal-card">
+    <div class="modal-head">
+      <div>
+        <span class="modal-cat" id="modalCat"></span>
+        <h2 id="modalTitle"></h2>
+      </div>
+      <button class="modal-close" id="modalClose" aria-label="Close">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<a href="https://wa.me/201101757696" target="_blank" rel="noopener noreferrer" class="fab fab-wa" aria-label="WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+</a>
+<button class="fab fab-top" id="toTop" aria-label="To Top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
 <script>
-// ===== إعدادات تعدلها إنت =====
-// رقم الواتساب بصيغة دولية من غير + ولا أصفار: مصر = 20 ثم الرقم بدون الصفر
-// مثال: 01012345678 تبقى 201012345678
-const WHATSAPP_NUMBER = "201101757696";
-// ==============================
-
-// قائمة الموبايل
-const menuBtn = document.getElementById("menuBtn");
-const nav = document.getElementById("nav");
-
-menuBtn.addEventListener("click", () => {
-  const open = nav.classList.toggle("open");
-  menuBtn.setAttribute("aria-expanded", open);
-});
-
-// اقفل القائمة بعد الضغط على أي رابط
-nav.querySelectorAll("a").forEach((a) =>
-  a.addEventListener("click", () => {
-    nav.classList.remove("open");
-    menuBtn.setAttribute("aria-expanded", "false");
-  })
-);
-
-// نموذج طلب الخدمة: بيفتح واتساب برسالة جاهزة
-const form = document.getElementById("orderForm");
-const errorBox = document.getElementById("formError");
-
-form.addEventListener("submit", (e) => {
-  e.preventDefault();
-
-  const name = document.getElementById("name").value.trim();
-  const type = document.getElementById("type").value;
-  const details = document.getElementById("details").value.trim();
-
-  if (!name || !details) {
-    errorBox.textContent = "اكتب اسمك ووصف فكرتك الأول.";
-    return;
+// ==========================================
+// DATA & DICTIONARY
+// ==========================================
+const dict = {
+  ar: {
+    meta_title: 'Qaloryx Studio — تصميم وتطوير المواقع الإلكترونية',
+    skip_link: 'تخطي إلى المحتوى الرئيسي',
+    back_btn: 'السابق',
+    nav_home: 'الرئيسية', nav_about: 'من نحن', nav_services: 'خدماتنا', nav_portfolio: 'أعمالنا', nav_blog: 'المدونة', nav_contact: 'تواصل معنا', nav_cta: 'ابدأ مشروعك',
+    badge_home: 'Turning Ideas Into Digital Experiences',
+    hero_title: 'نحوّل أفكارك إلى<br><span class="grad-text">تجارب رقمية</span> استثنائية',
+    hero_lead: 'Qaloryx Studio هو استوديو متخصص في تصميم وتطوير المواقع الإلكترونية. نعمل على تحويل الأفكار إلى تجارب رقمية احترافية تجمع بين الإبداع والتكنولوجيا.',
+    start_project: 'ابدأ مشروعك الآن', view_work: 'شاهد أعمالنا',
+    tag_corporate: 'مواقع الشركات', tag_ecommerce: 'متاجر إلكترونية', tag_education: 'منصات تعليمية', tag_landing: 'صفحات هبوط',
+    float1_title: 'أداء فائق', float1_sub: 'سرعة تحميل عالية',
+    float2_title: 'تصميم متجاوب', float2_sub: 'على كل الأجهزة',
+    float3_title: 'جودة احترافية', float3_sub: 'اهتمام بأدق التفاصيل',
+    services_title: 'حلول رقمية <span class="grad-text">متكاملة</span>',
+    services_desc: 'نقدم مجموعة واسعة من الخدمات الرقمية المصممة خصيصاً لتلبية احتياجاتك وتحقيق أهدافك.',
+    all_services: 'جميع الخدمات',
+    why_title: 'لماذا تختار <span class="grad-text">Qaloryx Studio</span>؟',
+    why_desc: 'نركز على تقديم تصميمات عصرية، وتجربة استخدام سهلة، وسرعة أداء عالية، وتوافق كامل مع الهواتف وأجهزة الكمبيوتر.',
+    stat_projects: 'مشروع منجز', stat_satisfaction: 'رضا العملاء', stat_years: 'سنوات خبرة', stat_support: 'دعم فني',
+    process_title: 'آلية <span class="grad-text">العمل</span>',
+    process_desc: 'عملية واضحة ومنظمة من الفكرة إلى الإطلاق، نرافقك في كل خطوة.',
+    portfolio_title: 'أعمال <span class="grad-text">نفتخر بها</span>',
+    portfolio_desc: 'مجموعة من المشاريع التي عملنا عليها بشغف واحترافية.',
+    all_work: 'جميع الأعمال',
+    cta_title: 'لديك فكرة؟ <span class="grad-text">لنحوّلها معاً لواقع</span>',
+    cta_desc: 'تواصل معنا اليوم واحصل على استشارة مجانية لمشروعك الرقمي القادم.',
+    cta_whatsapp: 'تواصل عبر واتساب',
+    blog_title: 'من <span class="grad-text">المدونة</span>',
+    blog_desc: 'مقالات ونصائح حول تصميم وتطوير المواقع وتحسين الظهور في محركات البحث.',
+    all_posts: 'جميع المقالات',
+    about_h1: 'استوديو رقمي <span class="grad-text">بمعايير عالمية</span>',
+    about_lead: 'Qaloryx Studio هو استوديو متخصص في تصميم وتطوير المواقع الإلكترونية. نعمل على تحويل الأفكار إلى تجارب رقمية احترافية تجمع بين الإبداع والتكنولوجيا، مع التركيز على الأداء والسرعة وتجربة المستخدم وتحسين الظهور في محركات البحث.',
+    mission_title: 'مهمتنا <span class="grad-text">ورؤيتنا</span>',
+    mission_p1: 'نؤمن بأن الموقع الإلكتروني ليس مجرد واجهة، بل هو استثمار استراتيجي. لذلك نبني كل مشروع على أساس تقني متين، وتصميم مدروس، وتجربة مستخدم سلسة.',
+    mission_p2: 'هدفنا أن نكون الشريك الرقمي الموثوق للشركات والأفراد الطامحين لتحقيق حضور رقمي قوي ومستدام.',
+    values_title: 'قيمنا <span class="grad-text">الأساسية</span>',
+    services_page_title: 'حلول رقمية <span class="grad-text">متكاملة</span>',
+    services_page_desc: 'من الفكرة إلى الإطلاق، نقدم منظومة خدمات متكاملة تغطي جميع احتياجاتك الرقمية.',
+    contact_title: 'تواصل <span class="grad-text">معنا</span>',
+    contact_desc: 'أخبرنا عن مشروعك وسنعود إليك في أقرب وقت ممكن.',
+    contact_info_title: 'لنبدأ الحديث',
+    contact_info_desc: 'نحن هنا للإجابة على جميع استفساراتك ومساعدتك في تحقيق أهدافك الرقمية.',
+    contact_email_lbl: 'البريد الإلكتروني', contact_phone_lbl: 'الهاتف / واتساب', contact_location_lbl: 'الموقع', contact_location_val: 'مصر - القاهرة',
+    form_name: 'الاسم الكامل', form_name_ph: 'اسمك الكريم', form_email: 'البريد الإلكتروني', form_email_ph: 'you@example.com',
+    form_phone: 'رقم الجوال', form_phone_ph: '01101757696', form_service: 'نوع الخدمة', form_service_ph: 'اختر الخدمة',
+    form_service_1: 'موقع شركة', form_service_2: 'متجر إلكتروني', form_service_3: 'منصة تعليمية', form_service_4: 'موقع شخصي', form_service_5: 'صفحة هبوط', form_service_6: 'مطعم', form_service_7: 'أخرى',
+    form_message: 'تفاصيل المشروع', form_message_ph: 'أخبرنا عن فكرتك وأهدافك...', form_submit: 'إرسال الطلب',
+    form_success: 'سيفتح واتساب الآن، اضغط «إرسال» لتصلنا رسالتك.',form_note: 'بإرسالك الطلب فإنك توافق على سياسة الخصوصية الخاصة بنا.',
+    privacy_title: 'سياسة الخصوصية', privacy_updated: 'آخر تحديث: ديسمبر 2025',
+    privacy_h2_1: 'مقدمة', privacy_p_1: 'في Qaloryx Studio نلتزم بحماية خصوصية زوارنا وعملائنا. توضح هذه السياسة كيفية جمع المعلومات واستخدامها وحمايتها عند استخدام موقعنا الإلكتروني أو التواصل معنا.',
+    privacy_h2_2: 'المعلومات التي نجمعها',
+    privacy_li_1: 'المعلومات التي تقدمها طواعيةً عند التواصل معنا، مثل الاسم والبريد الإلكتروني ورقم الجوال وتفاصيل المشروع.',
+    privacy_li_2: 'بيانات تحليلية مجهولة الهوية حول استخدام الموقع، مثل الصفحات الأكثر زيارة ومدة التصفح.',
+    privacy_li_3: 'ملفات تعريف الارتباط (Cookies) الضرورية لتحسين تجربة التصفح.',
+    privacy_h2_3: 'كيف نستخدم المعلومات',
+    privacy_li_4: 'الرد على استفساراتك وتقديم الخدمات المطلوبة.',
+    privacy_li_5: 'تحسين جودة موقعنا وخدماتنا.',
+    privacy_li_6: 'إرسال تحديثات أو عروض بموافقتك فقط.',
+    privacy_h2_4: 'حماية البيانات', privacy_p_2: 'نطبق إجراءات أمنية تقنية وتنظيمية مناسبة لحماية بياناتك من الوصول غير المصرح به أو التغيير أو الإفشاء أو الإتلاف.',
+    privacy_h2_5: 'مشاركة المعلومات مع أطراف ثالثة', privacy_p_3: 'لا نبيع أو نؤجر بياناتك الشخصية لأي طرف ثالث. قد نشارك بعض البيانات مع مزوّدي خدمات موثوقين لتشغيل الموقع وتحسينه، وفق اتفاقيات تحفظ السرية.',
+    privacy_h2_6: 'حقوقك', privacy_p_4: 'يحق لك طلب الاطلاع على بياناتك أو تصحيحها أو حذفها في أي وقت عبر التواصل معنا على البريد الإلكتروني: amradelamradelali0@gmail.com.',
+    privacy_h2_7: 'التحديثات', privacy_p_5: 'قد نقوم بتحديث هذه السياسة من وقت لآخر. سيتم نشر أي تغييرات على هذه الصفحة مع تحديث تاريخ "آخر تحديث".',
+    footer_desc: 'استوديو متخصص في تصميم وتطوير المواقع الإلكترونية، نحوّل الأفكار إلى تجارب رقمية احترافية تجمع بين الإبداع والتكنولوجيا.',
+    footer_services: 'الخدمات', footer_links: 'روابط سريعة', footer_contact: 'تواصل معنا', footer_consult: 'اطلب استشارة', footer_privacy: 'سياسة الخصوصية', footer_rights: 'جميع الحقوق محفوظة.',
+    read_more: 'اقرأ المزيد',
+    
+    services: [
+      { key: 'corp', num: '01', title: 'مواقع الشركات', desc: 'مواقع احترافية تعكس هوية شركتك وتبني الثقة مع عملائك، مع تصميم عصري وتجربة استخدام سلسة.', icon: '<path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M9 11h.01M15 11h.01"/>' },
+      { key: 'ecom', num: '02', title: 'المتاجر الإلكترونية', desc: 'متاجر إلكترونية متكاملة مع سلة شراء آمنة وبوابات دفع متعددة وإدارة سهلة للمنتجات والطلبات.', icon: '<circle cx="9" cy="21" r="1.5"/><circle cx="19" cy="21" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/>' },
+      { key: 'edu', num: '03', title: 'المنصات التعليمية', desc: 'منصات تعليمية تفاعلية مع أنظمة إدارة الدورات والاختبارات وتتبع تقدم الطلاب بكل سهولة.', icon: '<path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>' },
+      { key: 'personal', num: '04', title: 'المواقع الشخصية', desc: 'مواقع شخصية مميزة تعرض أعمالك ومهاراتك بأسلوب احترافي يعزز حضورك الرقمي.', icon: '<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>' },
+      { key: 'landing', num: '05', title: 'صفحات الهبوط', desc: 'صفحات هبوط مُحسّنة لتحويل الزوار إلى عملاء، مصممة بدقة لتحقيق أعلى معدلات التحويل.', icon: '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>' },
+      { key: 'seo', num: '06', title: 'تحسين محركات البحث', desc: 'تطوير مواقعك الحالية وتحسين أدائها وسرعتها وتوافقها مع محركات البحث SEO.', icon: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>' }
+    ],
+    features: [
+      { title: 'تصميمات عصرية', desc: 'تصاميم حديثة وجذابة تعكس هوية علامتك التجارية وتميزها عن المنافسين.', icon: '<path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>' },
+      { title: 'سرعة أداء عالية', desc: 'مواقع سريعة الاستجابة تُحسّن تجربة المستخدم وترفع ترتيبك في محركات البحث.', icon: '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>' },
+      { title: 'توافق كامل', desc: 'تجربة متجاوبة تماماً على جميع الأجهزة — الهواتف والأجهزة اللوحية والحواسيب.', icon: '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>' },
+      { title: 'تجربة استخدام سهلة', desc: 'واجهات بديهية وسلسة تجعل التنقل داخل الموقع متعة للمستخدم.', icon: '<path d="M20 6 9 17l-5-5"/>' }
+    ],
+    process: [
+      { n: '01', title: 'الاكتشاف والتحليل', desc: 'نستمع لأفكارك وأهدافك ونحلل احتياجاتك وجمهورك المستهدف.' },
+      { n: '02', title: 'التصميم والابتكار', desc: 'نصمم واجهات عصرية تعكس هويتك مع التركيز على تجربة المستخدم.' },
+      { n: '03', title: 'التطوير والبرمجة', desc: 'نحوّل التصاميم إلى واقع برمجي متين وسريع وقابل للتوسع.' },
+      { n: '04', title: 'الإطلاق والدعم', desc: 'نطلق مشروعك ونوفر الدعم المستمر لضمان نجاحه على المدى الطويل.' }
+    ],
+    projects: [
+      { id: 'p1', cls: 'w1', cat: 'موقع شركة', title: 'NovaTech Solutions', desc: 'موقع تعريفي لشركة تقنية', badge: '' },
+      { id: 'p2', cls: 'w2', cat: 'متجر إلكتروني', title: 'Aura Store', desc: 'متجر أزياء إلكتروني', badge: '' },
+      { id: 'p3', cls: 'w3', cat: 'منصة تعليمية', title: 'BACADEMY', desc: 'منصة دورات تفاعلية', badge: 'تحت الإنشاء' },
+      { id: 'p4', cls: 'w4', cat: 'صفحة هبوط', title: 'FitPro Launch', desc: 'صفحة هبوط لتطبيق رياضي', badge: '' },
+      { id: 'p5', cls: 'w5', cat: 'موقع شخصي', title: 'Sarah Portfolio', desc: 'معرض أعمال مصممة جرافيك', badge: '' },
+      { id: 'p6', cls: 'w6', cat: 'موقع مطعم', title: 'Golden Chef', desc: 'موقع مطعم للمأكولات الشرقية', badge: '' }
+    ],
+    posts: [
+      { id: 'b1', emoji: '🚀', date: 'ديسمبر 2025', read: 'قراءة 5 دقائق', title: 'كيف تختار التقنيات المناسبة لموقعك القادم', excerpt: 'دليل عملي لاختيار التقنيات بناءً على احتياجات مشروعك الحقيقية وليس مجرد الضجيج.', body: '<p>اختيار حزمة التقنيات هو أحد أهم القرارات في أي مشروع ويب. يؤثر على الأداء، سهولة الصيانة، التكلفة، وسرعة إطلاق الميزات.</p><p>ابدأ من متطلباتك: هل يحتاج موقعك إلى تفاعلية عالية؟ بيانات في الوقت الفعلي؟ نظام إدارة محتوى معقد؟ الإجابات هي التي يجب أن تقود اختيار التقنية.</p>' },
+      { id: 'b2', emoji: '⚡', date: 'نوفمبر 2025', read: 'قراءة 7 دقائق', title: 'مؤشرات الويب الأساسية (Core Web Vitals) وأهميتها', excerpt: 'شرح لمؤشرات تجربة الصفحة من جوجل، وما يمكنك فعله اليوم لتحسينها.', body: '<p>Core Web Vitals هي مجموعة من المقاييس التي تستخدمها جوجل لقياس تجربة المستخدم الحقيقية على موقعك: LCP (التحميل)، INP (التفاعل)، CLS (الاستقرار البصري).</p><p>من أهم الخطوات: ضغط الصور، تأجيل جافا سكريبت غير الضروري، واستخدام صيغ الصور الحديثة.</p>' },
+      { id: 'b3', emoji: '🎯', date: 'أكتوبر 2025', read: 'قراءة 6 دقائق', title: 'قائمة تحقق SEO التقني الشاملة لعام 2026', excerpt: 'من HTML الدلالي والبيانات المنظمة إلى خرائط الموقع ومؤشرات الويب الأساسية.', body: '<p>الـ SEO التقني هو الأساس الذي تُبنى عليه أي استراتيجية محتوى. إذا لم تستطع جوجل الزحف إلى صفحاتك وفهرستها بشكل صحيح، فلن يساعدك أي محتوى.</p><p>ابدأ بالأساسيات: HTML نظيف، عناوين وأوصاف وصفية، خريطة موقع منظمة، وملف robots.txt لا يحظر الصفحات المهمة.</p>' }
+    ],
+    values: [
+      { n: '01', title: 'الجودة أولاً', desc: 'لا نساوم على الجودة — يتم مراجعة كل تفصيلة بعناية قبل التسليم.' },
+      { n: '02', title: 'الشفافية', desc: 'تواصل واضح، جداول زمنية صادقة، وشفافية كاملة طوال فترة المشروع.' },
+      { n: '03', title: 'الابتكار', desc: 'نواكب أحدث التقنيات واتجاهات التصميم لإبقاء مشروعك في الصدارة.' },
+      { n: '04', title: 'الأداء', desc: 'مواقع سريعة ومستقرة ومحسّنة لمؤشرات الويب الأساسية ومحركات البحث.' },
+      { n: '05', title: 'الشراكة', desc: 'نرى عملاءنا كشركاء على المدى الطويل، وليس مجرد صفقات عابرة.' },
+      { n: '06', title: 'الأمان', desc: 'نتبع أفضل ممارسات الأمان للحفاظ على بياناتك وبيانات مستخدميك.' }
+    ]
+  },
+  en: {
+    meta_title: 'Qaloryx Studio — Website Design & Development',
+    skip_link: 'Skip to main content',
+    back_btn: 'Back',
+    nav_home: 'Home', nav_about: 'About', nav_services: 'Services', nav_portfolio: 'Portfolio', nav_blog: 'Blog', nav_contact: 'Contact', nav_cta: 'Start Project',
+    badge_home: 'Turning Ideas Into Digital Experiences',
+    hero_title: 'Turn your ideas into<br><span class="grad-text">digital experiences</span> that stand out',
+    hero_lead: 'Qaloryx Studio is a specialized web design and development studio. We transform ideas into professional digital experiences that blend creativity with technology.',
+    start_project: 'Start your project', view_work: 'View our work',
+    tag_corporate: 'Corporate websites', tag_ecommerce: 'E-commerce', tag_education: 'Educational platforms', tag_landing: 'Landing pages',
+    float1_title: 'High performance', float1_sub: 'Lightning-fast loading',
+    float2_title: 'Responsive design', float2_sub: 'On every device',
+    float3_title: 'Pro quality', float3_sub: 'Attention to detail',
+    services_title: 'Complete <span class="grad-text">digital solutions</span>',
+    services_desc: 'A wide range of digital services designed to meet your needs and achieve your goals.',
+    all_services: 'All services',
+    why_title: 'Why choose <span class="grad-text">Qaloryx Studio</span>?',
+    why_desc: 'We focus on modern designs, an easy user experience, high performance, and full compatibility across phones and computers.',
+    stat_projects: 'Projects delivered', stat_satisfaction: 'Client satisfaction', stat_years: 'Years of experience', stat_support: 'Technical support',
+    process_title: 'How we <span class="grad-text">work</span>',
+    process_desc: 'A clear, organized process from idea to launch — we walk with you every step of the way.',
+    portfolio_title: 'Work we\'re <span class="grad-text">proud of</span>',
+    portfolio_desc: 'A selection of projects we\'ve built with passion and professionalism.',
+    all_work: 'All projects',
+    cta_title: 'Got an idea? <span class="grad-text">Let\'s make it real</span>',
+    cta_desc: 'Get in touch today and receive a free consultation for your next digital project.',
+    cta_whatsapp: 'Chat on WhatsApp',
+    blog_title: 'From the <span class="grad-text">blog</span>',
+    blog_desc: 'Articles and tips on web design, development, and search engine optimization.',
+    all_posts: 'All articles',
+    about_h1: 'A digital studio <span class="grad-text">by world-class standards</span>',
+    about_lead: 'Qaloryx Studio is a specialized web design and development studio. We turn ideas into professional digital experiences that blend creativity and technology, with a focus on performance, speed, UX, and search engine visibility.',
+    mission_title: 'Our mission <span class="grad-text">and vision</span>',
+    mission_p1: 'We believe a website is more than an interface — it\'s a strategic investment. That\'s why we build every project on a solid technical foundation, thoughtful design, and a smooth user experience.',
+    mission_p2: 'Our goal is to be the trusted digital partner for companies and individuals looking to build a strong, sustainable online presence.',
+    values_title: 'Our core <span class="grad-text">values</span>',
+    services_page_title: 'Complete <span class="grad-text">digital solutions</span>',
+    services_page_desc: 'From idea to launch — an integrated suite of services covering all your digital needs.',
+    contact_title: 'Get in <span class="grad-text">touch</span>',
+    contact_desc: 'Tell us about your project and we\'ll get back to you as soon as possible.',
+    contact_info_title: 'Let\'s start the conversation',
+    contact_info_desc: 'We\'re here to answer all your questions and help you achieve your digital goals.',
+    contact_email_lbl: 'Email', contact_phone_lbl: 'Phone / WhatsApp', contact_location_lbl: 'Location', contact_location_val: 'Egypt - Cairo',
+    form_name: 'Full name', form_name_ph: 'Your name', form_email: 'Email', form_email_ph: 'you@example.com',
+    form_phone: 'Phone number', form_phone_ph: '01101757696', form_service: 'Service type', form_service_ph: 'Choose a service',
+    form_service_1: 'Corporate website', form_service_2: 'E-commerce store', form_service_3: 'Educational platform', form_service_4: 'Personal website', form_service_5: 'Landing page', form_service_6: 'Restaurant', form_service_7: 'Other',
+    form_message: 'Project details', form_message_ph: 'Tell us about your idea and goals...', form_submit: 'Send request',
+    form_success: 'WhatsApp will open now. Press Send so your message reaches us.', form_note: 'By submitting this form, you agree to our privacy policy.',
+    privacy_title: 'Privacy Policy', privacy_updated: 'Last updated: December 2025',
+    privacy_h2_1: 'Introduction', privacy_p_1: 'At Qaloryx Studio we are committed to protecting the privacy of our visitors and clients. This policy explains how we collect, use, and protect your information when you use our website or contact us.',
+    privacy_h2_2: 'Information we collect',
+    privacy_li_1: 'Information you voluntarily provide when contacting us, such as your name, email, phone number, and project details.',
+    privacy_li_2: 'Anonymized analytics data about website usage, such as most-visited pages and browsing duration.',
+    privacy_li_3: 'Cookies necessary to improve your browsing experience.',
+    privacy_h2_3: 'How we use information',
+    privacy_li_4: 'Responding to your inquiries and providing requested services.',
+    privacy_li_5: 'Improving our website and services.',
+    privacy_li_6: 'Sending updates or offers only with your consent.',
+    privacy_h2_4: 'Data protection', privacy_p_2: 'We apply appropriate technical and organizational security measures to protect your data from unauthorized access, alteration, disclosure, or destruction.',
+    privacy_h2_5: 'Third-party sharing', privacy_p_3: 'We do not sell or rent your personal data to any third party. We may share limited data with trusted service providers to operate and improve the website, under confidentiality agreements.',
+    privacy_h2_6: 'Your rights', privacy_p_4: 'You have the right to request access to, correction of, or deletion of your data at any time by contacting us at: amradelamradelali0@gmail.com.',
+    privacy_h2_7: 'Updates', privacy_p_5: 'We may update this policy from time to time. Any changes will be posted on this page with an updated "Last updated" date.',
+    footer_desc: 'A studio specialized in web design and development. We turn ideas into professional digital experiences that blend creativity and technology.',
+    footer_services: 'Services', footer_links: 'Quick links', footer_contact: 'Contact', footer_consult: 'Request a consultation', footer_privacy: 'Privacy policy', footer_rights: 'All rights reserved.',
+    read_more: 'Read more',
+    
+    services: [
+      { key: 'corp', num: '01', title: 'Corporate websites', desc: 'Professional websites that reflect your brand identity and build trust with your clients through modern design and seamless UX.', icon: '<path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M9 11h.01M15 11h.01"/>' },
+      { key: 'ecom', num: '02', title: 'E-commerce stores', desc: 'Fully integrated online stores with secure checkout, multiple payment gateways, and easy product & order management.', icon: '<circle cx="9" cy="21" r="1.5"/><circle cx="19" cy="21" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/>' },
+      { key: 'edu', num: '03', title: 'Educational platforms', desc: 'Interactive learning platforms with course management, quizzes, and student progress tracking — all made simple.', icon: '<path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>' },
+      { key: 'personal', num: '04', title: 'Personal websites', desc: 'Distinctive personal websites that showcase your work and skills in a professional way that boosts your digital presence.', icon: '<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>' },
+      { key: 'landing', num: '05', title: 'Landing pages', desc: 'Conversion-optimized landing pages, precisely designed to turn visitors into customers with the highest conversion rates.', icon: '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>' },
+      { key: 'seo', num: '06', title: 'SEO & optimization', desc: 'Technical and on-page SEO to improve your site\'s performance, speed, and visibility in search engines.', icon: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>' }
+    ],
+    features: [
+      { title: 'Modern designs', desc: 'Contemporary, attractive designs that reflect your brand identity and set you apart from competitors.', icon: '<path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>' },
+      { title: 'High performance', desc: 'Fast-loading websites that improve user experience and boost your search rankings.', icon: '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>' },
+      { title: 'Full compatibility', desc: 'A fully responsive experience on phones, tablets, and desktop computers.', icon: '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>' },
+      { title: 'Easy user experience', desc: 'Intuitive, smooth interfaces that make navigating your site a pleasure.', icon: '<path d="M20 6 9 17l-5-5"/>' }
+    ],
+    process: [
+      { n: '01', title: 'Discovery & analysis', desc: 'We listen to your ideas and goals, and analyze your needs and target audience.' },
+      { n: '02', title: 'Design & innovation', desc: 'We design modern interfaces that reflect your brand, focusing on user experience.' },
+      { n: '03', title: 'Development', desc: 'We turn designs into solid, fast, and scalable code.' },
+      { n: '04', title: 'Launch & support', desc: 'We launch your project and provide ongoing support to ensure long-term success.' }
+    ],
+    projects: [
+      { id: 'p1', cls: 'w1', cat: 'Corporate website', title: 'NovaTech Solutions', desc: 'Tech company profile', badge: '' },
+      { id: 'p2', cls: 'w2', cat: 'E-commerce', title: 'Aura Store', desc: 'Fashion e-commerce store', badge: '' },
+      { id: 'p3', cls: 'w3', cat: 'Educational platform', title: 'BACADEMY', desc: 'Interactive courses platform', badge: 'Under Construction' },
+      { id: 'p4', cls: 'w4', cat: 'Landing page', title: 'FitPro Launch', desc: 'Fitness app landing page', badge: '' },
+      { id: 'p5', cls: 'w5', cat: 'Personal website', title: 'Sarah Portfolio', desc: 'Graphic designer portfolio', badge: '' },
+      { id: 'p6', cls: 'w6', cat: 'Restaurant', title: 'Golden Chef', desc: 'Oriental restaurant website', badge: '' }
+    ],
+    posts: [
+      { id: 'b1', emoji: '🚀', date: 'Dec 2025', read: '5 min read', title: 'How to choose the right tech stack for your next website', excerpt: 'A practical guide to picking the right technologies based on your project\'s real needs — not hype.', body: '<p>Choosing a tech stack is one of the most consequential decisions in any web project. It affects performance, maintainability, cost, and how quickly you can ship features.</p><p>Start from your requirements: does your site need heavy interactivity? Real-time data? The answers should drive the technology.</p>' },
+      { id: 'b2', emoji: '⚡', date: 'Nov 2025', read: '7 min read', title: 'Core Web Vitals: what they are and why they matter', excerpt: 'Google\'s page experience signals explained — and what you can do today to improve yours.', body: '<p>Core Web Vitals are a set of metrics Google uses to measure real-world user experience on your site: LCP (loading), INP (interactivity), and CLS (visual stability).</p><p>Common wins: compress and lazy-load images, defer non-critical JavaScript, and use modern image formats.</p>' },
+      { id: 'b3', emoji: '🎯', date: 'Oct 2025', read: '6 min read', title: 'The complete technical SEO checklist for 2026', excerpt: 'From semantic HTML and schema markup to sitemaps and Core Web Vitals — a practical checklist.', body: '<p>Technical SEO is the foundation every content strategy is built on. If Google can\'t crawl and index your pages properly, no amount of great writing will help.</p><p>Start with the essentials: clean HTML, descriptive title tags, a structured sitemap, and a robots.txt that doesn\'t block important pages.</p>' }
+    ],
+    values: [
+      { n: '01', title: 'Quality first', desc: 'We never compromise on quality — every detail is carefully reviewed before delivery.' },
+      { n: '02', title: 'Transparency', desc: 'Clear communication, honest timelines, and full transparency throughout the project.' },
+      { n: '03', title: 'Innovation', desc: 'We follow the latest technologies and design trends to keep your project ahead.' },
+      { n: '04', title: 'Performance', desc: 'Fast, stable websites optimized for Core Web Vitals and search engines.' },
+      { n: '05', title: 'Partnership', desc: 'We see our clients as long-term partners, not one-off transactions.' },
+      { n: '06', title: 'Security', desc: 'We follow security best practices to keep your data and your users safe.' }
+    ]
   }
-  errorBox.textContent = "";
+};
 
-  if (WHATSAPP_NUMBER.includes("X")) {
-    errorBox.textContent = "رقم الواتساب لسه ما اتحطش في ملف script.js.";
-    return;
-  }
+// ==========================================
+// STATE & ROUTING
+// ==========================================
+let currentLang = localStorage.getItem('qaloryx-lang') || 'ar';
+let currentTheme = localStorage.getItem('qaloryx-theme') || 'dark';
+let currentPage = 'home';
 
-  const text =
-    "السلام عليكم، عايز أطلب خدمة من WEBORA\n" +
-    "الاسم: " + name + "\n" +
-    "نوع الموقع: " + type + "\n" +
-    "الفكرة: " + details;
-
-  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
-  window.open(url, "_blank");
-});
-
-// رابط واتساب في الفوتر (من نفس الرقم)
-const waLink = document.getElementById("waLink");
-if (!WHATSAPP_NUMBER.includes("X")) {
-  waLink.href = "https://wa.me/" + WHATSAPP_NUMBER;
-} else {
-  waLink.style.display = "none";
+// ==========================================
+// RENDER FUNCTIONS
+// ==========================================
+function renderServices() {
+  const html = dict[currentLang].services.map(s => `
+    <article class="service reveal">
+      <span class="service-num">${s.num}</span>
+      <div class="service-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${s.icon}</svg>
+      </div>
+      <h3>${s.title}</h3>
+      <p>${s.desc}</p>
+    </article>
+  `).join('');
+  document.querySelectorAll('#servicesGridHome, #servicesGrid').forEach(el => el.innerHTML = html);
 }
 
-// سنة الفوتر
-document.getElementById("year").textContent = new Date().getFullYear();
+function renderFeatures() {
+  const html = dict[currentLang].features.map(f => `
+    <div class="feature">
+      <div class="feature-ic" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${f.icon}</svg>
+      </div>
+      <div><h4>${f.title}</h4><p>${f.desc}</p></div>
+    </div>
+  `).join('');
+  const el = document.getElementById('featureList');
+  if (el) el.innerHTML = html;
+}
 
+function renderProcess() {
+  const html = dict[currentLang].process.map((p, i) => `
+    <div class="step reveal d${i}">
+      <div class="step-num">${p.n}</div>
+      <h4>${p.title}</h4>
+      <p>${p.desc}</p>
+    </div>
+  `).join('');
+  document.querySelectorAll('#processGridHome, #processGridServices').forEach(el => el.innerHTML = html);
+}
+
+function renderProjects() {
+  const html = dict[currentLang].projects.map(p => `
+    <button class="work ${p.cls} reveal" onclick="openProject('${p.id}')" type="button" aria-label="${p.title}">
+      <div class="work-bg" aria-hidden="true"></div>
+      ${p.badge ? `<div class="work-badge">${p.badge}</div>` : ''}
+      <div class="work-arrow" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      <span class="work-cat">${p.cat}</span>
+      <h4>${p.title}</h4>
+      <p>${p.desc}</p>
+    </button>
+  `).join('');
+  document.querySelectorAll('#portfolioGridHome, #portfolioGrid').forEach(el => el.innerHTML = html);
+}
+
+function renderPosts() {
+  const html = dict[currentLang].posts.map(p => `
+    <button class="post reveal" onclick="openPost('${p.id}')" type="button">
+      <div class="post-cover" aria-hidden="true">${p.emoji}</div>
+      <div class="post-body">
+        <div class="post-meta"><span>${p.date}</span><span>·</span><span>${p.read}</span></div>
+        <h3>${p.title}</h3>
+        <p>${p.excerpt}</p>
+        <span class="post-more">${dict[currentLang].read_more} <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+      </div>
+    </button>
+  `).join('');
+  document.querySelectorAll('#blogGridHome, #blogGrid').forEach(el => el.innerHTML = html);
+}
+
+function renderValues() {
+  const html = dict[currentLang].values.map(v => `
+    <div class="value-card reveal">
+      <div class="value-num">${v.n}</div>
+      <h3>${v.title}</h3>
+      <p>${v.desc}</p>
+    </div>
+  `).join('');
+  const el = document.getElementById('valuesGrid');
+  if (el) el.innerHTML = html;
+}
+
+function updateStaticText() {
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    if (dict[currentLang][key]) el.innerHTML = dict[currentLang][key];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const key = el.dataset.i18nHtml;
+    if (dict[currentLang][key]) el.innerHTML = dict[currentLang][key];
+  });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.dataset.i18nPlaceholder;
+    if (dict[currentLang][key]) el.placeholder = dict[currentLang][key];
+  });
+  document.title = dict[currentLang].meta_title;
+}
+
+// ==========================================
+// CORE LOGIC
+// ==========================================
+function switchLanguage(lang) {
+  currentLang = lang;
+  localStorage.setItem('qaloryx-lang', lang);
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.getElementById('langLabel').textContent = lang === 'ar' ? 'EN' : 'ع';
+  
+  updateStaticText();
+  renderServices();
+  renderFeatures();
+  renderProcess();
+  renderProjects();
+  renderPosts();
+  renderValues();
+  
+  setupRevealObserver();
+}
+
+function switchTheme(theme) {
+  currentTheme = theme;
+  localStorage.setItem('qaloryx-theme', theme);
+  document.documentElement.setAttribute('data-theme', theme);
+}
+
+function navigate(page, isPopState = false) {
+  if (!document.getElementById('page-' + page)) page = 'home';
+  if (currentPage === page && !isPopState) return;
+
+  currentPage = page;
+
+  // Update UI
+  document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.dataset.page === page));
+  document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('active', a.dataset.nav === page));
+
+  // Update Browser History
+  if (!isPopState) {
+    history.pushState({ page: page }, '', '#' + page);
+  }
+
+  // Toggle Back Button Visibility & Nav Menu
+  const backBtn = document.getElementById('backBtn');
+  const navMenu = document.getElementById('navMenu');
+  if (currentPage === 'home') {
+    backBtn.style.display = 'none';
+  } else {
+    backBtn.style.display = 'flex';
+  }
+  
+  // Close mobile menu if open
+  navMenu.classList.remove('open');
+  document.getElementById('burger').setAttribute('aria-expanded', 'false');
+  
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  
+  // Trigger reveals for the new page
+  document.querySelectorAll('.page.active .reveal').forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('in');
+  });
+}
+
+function goBack() {
+  history.back();
+}
+
+window.addEventListener('popstate', (e) => {
+  if (e.state && e.state.page) {
+    navigate(e.state.page, true);
+  } else {
+    navigate('home', true);
+  }
+});
+
+// ==========================================
+// REVEAL OBSERVER
+// ==========================================
+let revealObserver;
+function setupRevealObserver() {
+  if (revealObserver) revealObserver.disconnect();
+  revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        revealObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+}
+
+// ==========================================
+// COUNTERS
+// ==========================================
+function setupCounters() {
+  const counterObserver = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target;
+      const target = +el.dataset.target;
+      const duration = 1400;
+      const start = performance.now();
+      const tick = now => {
+        const p = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased);
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+      counterObserver.unobserve(el);
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.counter').forEach(c => counterObserver.observe(c));
+}
+
+// ==========================================
+// MODAL
+// ==========================================
+const modal = document.getElementById('modal');
+const modalCat = document.getElementById('modalCat');
+const modalTitle = document.getElementById('modalTitle');
+const modalBody = document.getElementById('modalBody');
+const modalClose = document.getElementById('modalClose');
+
+function openProject(id) {
+  const p = dict[currentLang].projects.find(x => x.id === id);
+  if (!p) return;
+  modalCat.textContent = p.cat;
+  modalTitle.textContent = p.title;
+  
+  const desc = currentLang === 'ar' 
+    ? 'مشروع تصميم وتطوير متكامل، بُني بمعايير حديثة وأداء عالٍ وتجربة استخدام سلسة على جميع الأجهزة. شمل المشروع تصميم الهوية البصرية، والواجهات المتجاوبة، وأساسيات SEO التقني.'
+    : 'A complete design and development project built with a modern aesthetic, optimized performance, and a seamless user experience across all devices. Included brand-aligned visual design, responsive layouts, and technical SEO foundations.';
+    
+  const tags = currentLang === 'ar' 
+    ? ['تصميم UI/UX', 'تطوير', 'تحسين محركات البحث', 'استجابة كاملة']
+    : ['UI/UX Design', 'Development', 'SEO', 'Fully Responsive'];
+    
+  modalBody.innerHTML = `<p>${p.desc}</p><p>${desc}</p><div class="modal-tags">${tags.map(t => `<span>${t}</span>`).join('')}</div>`;
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function openPost(id) {
+  const p = dict[currentLang].posts.find(x => x.id === id);
+  if (!p) return;
+  modalCat.textContent = currentLang === 'ar' ? 'المدونة' : 'Blog';
+  modalTitle.textContent = p.title;
+  modalBody.innerHTML = p.body;
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+modalClose.addEventListener('click', () => {
+  modal.classList.remove('open');
+  document.body.style.overflow = '';
+});
+modal.addEventListener('click', e => { if (e.target === modal) { modal.classList.remove('open'); document.body.style.overflow = ''; } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) { modal.classList.remove('open'); document.body.style.overflow = ''; } });
+
+// ==========================================
+// INITIALIZATION
+// ==========================================
+document.addEventListener('DOMContentLoaded', () => {
+  // 1. Setup theme
+  switchTheme(currentTheme);
+  
+  // 2. Setup language & render dynamic content
+  switchLanguage(currentLang);
+  
+  // 3. Setup navigation based on hash (on initial load, we replaceState so back button is hidden)
+  const initialHash = window.location.hash.replace('#', '') || 'home';
+  navigate(initialHash, true);
+  history.replaceState({ page: initialHash }, '', '#' + initialHash);
+  
+  // 4. Setup observers
+  setupRevealObserver();
+  setupCounters();
+  
+  // 5. Attach event listeners
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    switchTheme(currentTheme === 'dark' ? 'light' : 'dark');
+  });
+  
+  document.getElementById('langToggle').addEventListener('click', () => {
+    switchLanguage(currentLang === 'ar' ? 'en' : 'ar');
+  });
+  
+  const burger = document.getElementById('burger');
+  const navMenu = document.getElementById('navMenu');
+  burger.addEventListener('click', () => {
+    const isOpen = navMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', isOpen);
+  });
+
+  // Scroll effects
+  const header = document.getElementById('siteHeader');
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    header.classList.toggle('scrolled', y > 30);
+    toTop.classList.toggle('show', y > 500);
+  }, { passive: true });
+  
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  
+  // Contact form
+  const form = document.getElementById('contactForm');
+  const formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    const val = id => document.getElementById(id).value.trim();
+    const service = val('cf-service') ? document.getElementById('cf-service').selectedOptions[0].textContent : '';
+    const labels = currentLang === 'ar'
+      ? ['الاسم', 'البريد', 'الهاتف', 'الخدمة', 'الرسالة']
+      : ['Name', 'Email', 'Phone', 'Service', 'Message'];
+    const text = [val('cf-name'), val('cf-email'), val('cf-phone'), service, val('cf-message')]
+      .map((v, i) => v ? labels[i] + ': ' + v : '')
+      .filter(Boolean)
+      .join('\n');
+    formMsg.classList.add('show');
+    window.location.href = 'https://wa.me/201101757696?text=' + encodeURIComponent(text);
+  });
+  
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+});
 </script>
 </body>
 </html>
